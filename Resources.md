@@ -13,6 +13,9 @@ Welcome to the resources wiki!
 - [External data](https://colab.research.google.com/notebooks/io.ipynb)
 - [Videos](https://www.youtube.com/watch?v=inN8seMm7UI&list=PLQY2H8rRoyvyK5aEDAI3wUUqC_F0oEroL)
 
+## GitHub
+- [Basics](https://rogerdudler.github.io/git-guide/) 
+
 ## Reproducibilty
 - [Book](https://the-turing-way.netlify.app/welcome)
 - [Video](https://youtu.be/q_bfyfZGCVY)
