@@ -7,7 +7,7 @@ Include who will be the point of contact, and when to run a meeting/activity
 
 
 ## Machine learning and Computer Science
-* ...
+* Create a page with useful videos and ebooks - could go on the pre-existing resources page [Herbie, Oct]
 * ...
 
 ## Personal Development
