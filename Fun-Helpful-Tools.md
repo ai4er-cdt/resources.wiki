@@ -2,4 +2,7 @@
 
 * [Google scholar button](https://chrome.google.com/webstore/detail/google-scholar-button/) - can let you quickly get the `bibtex` for a paper.
 
+* [Panoply](https://www.giss.nasa.gov/tools/panoply/) A nice tool from NASA for plotting and animating `netcdf`s from a point and click setup.
+
+* [ncview](http://meteora.ucsd.edu/~pierce/ncview_home_page.html) A quick tool for viewing `netcdf`s from command line. Unfortunately terrible colormaps. Very quick.
 
