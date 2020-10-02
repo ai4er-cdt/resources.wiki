@@ -1,20 +1,20 @@
 
-* NeurIPS
+* [NeurIPS](https://nips.cc/) - 6-12 December 2020
 
-* AI4GOOD
+* [AI4GOOD](https://aiforgood.itu.int/) - Continuous
 
-* Climate Informatics
+* [Climate Informatics](http://www.climateinformatics.org/) - September 2021
 
-* GPSS
+* [GPSS](http://gpss.cc/) - September 2021 - Gaussian Processes
 
-* Climate Engineering
+* [Climate Engineering](https://www.ce-conference.org/) - TBC 2021
 
-* ISPL
+* [ISPL](http://www.ispl2012.org/) - 11-14 July 2021 - Plants
 
-* AGU
+* [AGU](https://www.agu.org/Plan-for-a-Meeting/AGUMeetings) - 7-11 December 2020 - American Geophysical Union
 
-* EGU
+* [EGU](https://www.egu.eu/meetings/) - 25-30 April 2021 - European Geosciences
 
-* AMS
+* [AMS](https://annual.ametsoc.org/index.cfm/2021/) - 10-14 January 2021 - American Meteorological Society
 
-* EVA
+* [EVA](https://imstat.org/meetings-calendar/eva-2021/) - 28 Jun-2 Jul 2021 - Extreme Value Analysis
