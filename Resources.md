@@ -1,5 +1,8 @@
 Welcome to the resources wiki!
 
+## Python
+* [Dask Dataframe: Introduction](https://www.youtube.com/watch?v=AT2XtFehFSQ)
+
 ## Google Colab
 * [Introduction](https://colab.research.google.com/notebooks/intro.ipynb)
 * [Notebooks](https://colab.research.google.com/notebooks/)
