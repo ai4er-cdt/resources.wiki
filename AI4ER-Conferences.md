@@ -1,20 +1,20 @@
 
-*NEURIPS
+* NeurIPS
 
-*AI4GOOD
+* AI4GOOD
 
-*Climate Informatics
+* Climate Informatics
 
-*GPSS
+* GPSS
 
-*Climate Engineering
+* Climate Engineering
 
-*ISPL
+* ISPL
 
-*AGU
+* AGU
 
-*EGU
+* EGU
 
-*AMS
+* AMS
 
-*EVA
+* EVA
