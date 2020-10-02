@@ -8,9 +8,9 @@
 
 [iib-engineering-courses](http://teaching.eng.cam.ac.uk/node/3003#Group%20F)
 Definitely relevant:
-* [Deep Learning & Structured Data](http://teaching.eng.cam.ac.uk/syllabus/part-iib/4f10:-deep-learning-&-structured-data)[16 Lectures, Michaelmas]
-* [Probabilistic Machine Learning](http://teaching.eng.cam.ac.uk/syllabus/part-iib/4f13:-probabilistic-machine-learning)[16 Lectures, Michaelmas]
-* [Computational Statistics & Machine Learning](http://teaching20-21.eng.cam.ac.uk/syllabus/part-iib/4m24:-computational-statistics-and-machine-learning)
+* [Deep Learning & Structured Data](http://teaching.eng.cam.ac.uk/syllabus/part-iib/4f10:-deep-learning-&-structured-data) [16 Lectures, Michaelmas]
+* [Probabilistic Machine Learning](http://teaching.eng.cam.ac.uk/syllabus/part-iib/4f13:-probabilistic-machine-learning) [16 Lectures, Michaelmas]
+* [Computational Statistics & Machine Learning](http://teaching20-21.eng.cam.ac.uk/syllabus/part-iib/4m24:-computational-statistics-and-machine-learning) [16 Lectures, Michaelmas]
 
 Possibly relevant:
 * [Computer Vision](http://teaching.eng.cam.ac.uk/syllabus/part-iib/4f12:-computer-vision)[16 Lectures, Michaelmas]
