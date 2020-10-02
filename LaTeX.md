@@ -28,7 +28,7 @@ mv aux/${filename}.vrb  aux/${filename}-blx.bib .
 
 pdflatex --interaction nonstopmode --shell-escape ${filename}.tex 
 makeindex -c -s myindex.ist ${filename}.idx
-bibtex ${filename} #>/dev/null
+bibtex ${filename}
 makeindex -c -s myindex.ist ${filename}.idx 
 pdflatex  --interaction nonstopmode  --shell-escape ${filename}.tex 
 
