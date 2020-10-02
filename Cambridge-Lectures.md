@@ -19,7 +19,7 @@ Definitely relevant:
 Possibly relevant:
 * [Computer Vision](http://teaching.eng.cam.ac.uk/syllabus/part-iib/4f12:-computer-vision) [16 Lectures, Michaelmas]
 * [Practical Optimisation](http://teaching.eng.cam.ac.uk/syllabus/part-iib/4m17%3A-practical-optimisation/) [16 Lectures, Michaelmas]
-* [Climate Change Mitigation](http://teaching.eng.cam.ac.uk/content/engineering-tripos-part-iib-4m22-climite-change-mitigation-2020-21) - seems like useful background knowledge
+* [Climate Change Mitigation](http://teaching.eng.cam.ac.uk/content/engineering-tripos-part-iib-4m22-climite-change-mitigation-2020-21) [14 Lectures, Michaelmas] - seems like useful background knowledge
 
 Maybe relevant, but probably not (see notes):
 * [An Optimisation Based Approach to Control](http://teaching.eng.cam.ac.uk/syllabus/part-iib/4f3:-an-optimisation-based-approach-to-control) [16 Lectures, Lent] - has a *minute* amount about RL in it and would require you to know quite a lot about the maths behind systems & control, so probably not worth it.
