@@ -1,4 +1,6 @@
 
+* [JASMIN2020](https://www.ceda.ac.uk/events/jasmin2020-virtual-event/) - 29-30 September 2020
+
 * [NeurIPS](https://nips.cc/) - 6-12 December 2020
 
 * [AI4GOOD](https://aiforgood.itu.int/) - Continuous
