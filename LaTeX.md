@@ -26,11 +26,11 @@ mv aux/${filename}.snm aux/${filename}.fls aux/${filename}.run.xml .
 mv aux/${filename}.nav aux/${filename}.dvi aux/${filename}.fdb_latexmk .
 mv aux/${filename}.vrb  aux/${filename}-blx.bib .
 
-pdflatex --interaction nonstopmode --shell-escape ${filename}.tex # >/dev/null
+pdflatex --interaction nonstopmode --shell-escape ${filename}.tex 
 makeindex -c -s myindex.ist ${filename}.idx
 bibtex ${filename} #>/dev/null
 makeindex -c -s myindex.ist ${filename}.idx 
-pdflatex  --interaction nonstopmode  --shell-escape ${filename}.tex #>/dev/null
+pdflatex  --interaction nonstopmode  --shell-escape ${filename}.tex 
 
 
 mv ${filename}.lo* *.aux ${filename}.ilg ${filename}.ind ${filename}.toc aux/
