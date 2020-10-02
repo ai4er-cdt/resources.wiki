@@ -23,9 +23,12 @@ Welcome to the resources wiki!
 
 ## Deep Learning
 ### Beginner resources
+These resources are ordered by usefulness within each subsection.
 #### Videos
 - [3Blue1Brown Deep Learning Series](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi) - a good intro to get intuition
 - [MIT Deep Learning Lectures (2020)](https://www.youtube.com/playlist?list=PLtBw6njQRU-rwp5__7C0oIVt26ZgjG9NI) - the first 6 are a good overview of the different areas of neural network research
+- [Hugo Larochelle's Short Lectures (2016)](https://www.youtube.com/playlist?list=PL6Xpj9I5qXYEcOhn7TqghAJ6NAPrNmUBH) - quite dated now but the first 17 are good
+- [How NNs Work](https://www.youtube.com/playlist?list=PLVZqlMpoM6kaJX_2lLKjEhWI0NlqHfqzp)
 
 #### Online Courses
 - [Coursera Deep Learning Part 1](https://www.coursera.org/learn/neural-networks-deep-learning?specialization=deep-learning) and [Part 2](https://www.coursera.org/learn/deep-neural-network?specialization=deep-learning) - covers all the basics but in the form of short videos + notebooks with code if you prefer that
