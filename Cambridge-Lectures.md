@@ -1,4 +1,3 @@
-## Maths
 
 [part-iii-continuum-mechanics-courses](https://www.maths.cam.ac.uk/postgrad/part-iii/continuum-mechanics-courses#overlay-context=part-iii-guide-courses)
 * Fluid Dynamics of the Climate [24 lectures, Michaelmas]
@@ -8,7 +7,6 @@
 * Topics in Statistical Theory [16 lectures, Michaelmas] **includes extreme value theory**
 
 
-## Engineering
 
 [iib-engineering-courses](http://teaching.eng.cam.ac.uk/node/3003#Group%20F)
 
@@ -20,3 +18,6 @@ Definitely relevant:
 Possibly relevant:
 * [Computer Vision](http://teaching.eng.cam.ac.uk/syllabus/part-iib/4f12:-computer-vision) [16 Lectures, Michaelmas]
 * [Practical Optimisation](http://teaching.eng.cam.ac.uk/syllabus/part-iib/4m17%3A-practical-optimisation/) [16 Lectures, Michaelmas]
+
+Maybe relevant, but probably not (see notes):
+* [An Optimisation Based Approach to Control](http://teaching.eng.cam.ac.uk/syllabus/part-iib/4f3:-an-optimisation-based-approach-to-control) [16 Lectures, Lent] - has a *minute* amount about RL in it and would require you to know quite a lot about the maths behind systems & control, so probably not worth it.
