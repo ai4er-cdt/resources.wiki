@@ -1,8 +1,10 @@
 # Overleaf
 
-Overleaf is great, especially for collaborating with your supervisor. It provides a google-docs type interface and deals with all the annoying parts of LaTeX for you. However for large documents, or when your images have too many components (e.g. large pdf figures), it can compile very slowly.
+Overleaf is great, especially for collaborating with your supervisor. It provides a google-docs type interface and deals with all the annoying parts of LaTeX for you. However for large documents, or when your images have too many components it can compile very slowly.
 
-# Locally
+# Local
+
+[https://www.latex-project.org/get/](https://www.latex-project.org/get/)
 
 Compiling LaTeX locally is (almost certainnly) faster and won't be affected by your wifi or the Overleaf server going down.
 
