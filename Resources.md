@@ -4,16 +4,38 @@ Welcome to the resources wiki!
 * [Dask Dataframe: Introduction](https://www.youtube.com/watch?v=AT2XtFehFSQ)
 
 ## Google Colab
-* [Introduction](https://colab.research.google.com/notebooks/intro.ipynb)
-* [Notebooks](https://colab.research.google.com/notebooks/)
-  * examples,
-  * your own,
-  * link to Google Drive,
-  * link to GitHub.
-* [External data](https://colab.research.google.com/notebooks/io.ipynb)
-* [Videos](https://www.youtube.com/watch?v=inN8seMm7UI&list=PLQY2H8rRoyvyK5aEDAI3wUUqC_F0oEroL)
+- [Introduction](https://colab.research.google.com/notebooks/intro.ipynb)
+- [Notebooks](https://colab.research.google.com/notebooks/)
+  - examples,
+  - your own,
+  - link to Google Drive,
+  - link to GitHub.
+- [External data](https://colab.research.google.com/notebooks/io.ipynb)
+- [Videos](https://www.youtube.com/watch?v=inN8seMm7UI&list=PLQY2H8rRoyvyK5aEDAI3wUUqC_F0oEroL)
 
 ## Reproducibilty
-* [Book](https://the-turing-way.netlify.app/welcome)
-* [Video](https://youtu.be/q_bfyfZGCVY)
-* [Github](https://github.com/alan-turing-institute/the-turing-way)
+- [Book](https://the-turing-way.netlify.app/welcome)
+- [Video](https://youtu.be/q_bfyfZGCVY)
+- [Github](https://github.com/alan-turing-institute/the-turing-way)
+
+## Machine Learning
+- TODO: Move over Tom's list from Slack
+
+## Deep Learning
+### Beginner resources
+#### Videos
+- [3Blue1Brown Deep Learning Series](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi) - a good intro to get intuition
+- [MIT Deep Learning Lectures (2020)](https://www.youtube.com/playlist?list=PLtBw6njQRU-rwp5__7C0oIVt26ZgjG9NI) - the first 6 are a good overview of the different areas of neural network research
+
+#### Online Courses
+- [Coursera Deep Learning Part 1](https://www.coursera.org/learn/neural-networks-deep-learning?specialization=deep-learning) and [Part 2](https://www.coursera.org/learn/deep-neural-network?specialization=deep-learning) - covers all the basics but in the form of short videos + notebooks with code if you prefer that
+
+#### Books & Websites
+- [Interactive neural network in your browser](https://playground.tensorflow.org/) - play around with this to get intuition for all the hyperparameters
+- [Nielsen's online textbook](http://neuralnetworksanddeeplearning.com/) - a fairly mathematical but very readable version of the DL basics
+- [Part 2 of the Deep Learning textbook](http://www.deeplearningbook.org/) - even more detailed version of the above
+- [CS231n (Stanford)](https://cs231n.github.io/convolutional-networks/) - one of the best explanations of neural networks specialised for images
+
+#### Code
+- [PyTorch basic tutorial](https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html) - PyTorch is a Python library for neural networks that is the most popular among researchers (due to the clunkiness of Tensorflow, the other popular library)
+- [JAX library](https://github.com/google/jax) and [tutorial](https://jax.readthedocs.io/en/latest/notebooks/quickstart.html) - JAX is a relatively new neural network library which is basically Numpy + AutoDiff + GPU support. It's a much more bare bones framework compared to PyTorch but can be useful to see exactly what is going on.
