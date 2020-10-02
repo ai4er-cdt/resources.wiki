@@ -1,6 +1,6 @@
 # Overleaf
 
-Overleaf is great, especially for collaborating with your supervisor. It provides a google-docs type interface and deals with all the annoying parts of LaTeX for you.
+Overleaf is great, especially for collaborating with your supervisor. It provides a google-docs type interface and deals with all the annoying parts of LaTeX for you. However for large documents, or when your images have too many components (e.g. large pdf figures), it can compile very slowly.
 
 # Locally
 
