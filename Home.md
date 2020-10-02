@@ -2,7 +2,7 @@
 
 These could be dates and times for weekly meetups, Zoom details shared in Slack
 
-* Journal club:info on #journal-club on slack [needs to be setup]
+* Journal club: information and Zoom link on #journal-club on slack [needs to be setup]
 * Coffee meetups:
 * Lunch:
 
