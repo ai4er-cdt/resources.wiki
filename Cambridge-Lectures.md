@@ -14,5 +14,5 @@ Definitely relevant:
 * [Computational Statistics & Machine Learning](http://teaching20-21.eng.cam.ac.uk/syllabus/part-iib/4m24:-computational-statistics-and-machine-learning) [16 Lectures, Michaelmas]
 
 Possibly relevant:
-* [Computer Vision] (http://teaching.eng.cam.ac.uk/syllabus/part-iib/4f12:-computer-vision) [16 Lectures, Michaelmas]
-* [Practical Optimisation] (http://teaching.eng.cam.ac.uk/syllabus/part-iib/4m17%3A-practical-optimisation/) [16 Lectures, Michaelmas]
+* [Computer Vision](http://teaching.eng.cam.ac.uk/syllabus/part-iib/4f12:-computer-vision) [16 Lectures, Michaelmas]
+* [Practical Optimisation](http://teaching.eng.cam.ac.uk/syllabus/part-iib/4m17%3A-practical-optimisation/) [16 Lectures, Michaelmas]
