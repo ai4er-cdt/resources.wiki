@@ -19,4 +19,6 @@
 
 * [AMS](https://annual.ametsoc.org/index.cfm/2021/) - 10-14 January 2021 - American Meteorological Society
 
+* [AMS Hurricanes + Tropical Meteorology](https://www.ametsoc.org/index.cfm/ams/meetings-events/ams-meetings/34th-conference-on-hurricanes-and-tropical-meteorology/) - 09–14 May 2021
+
 * [EVA](https://imstat.org/meetings-calendar/eva-2021/) - 28 Jun-2 Jul 2021 - Extreme Value Analysis
