@@ -6,7 +6,7 @@
 
 [part-iii-statistics](https://www.maths.cam.ac.uk/postgrad/part-iii/statistics#overlay-context=part-iii-guide-courses)
 * Topics in Statistical Theory [16 lectures, Michaelmas] **includes extreme value theory**
-
+* Causality [16 lectures, Michaelmas]
 
 # Engineering
 [iib-engineering-courses](http://teaching.eng.cam.ac.uk/node/3003#Group%20F)
