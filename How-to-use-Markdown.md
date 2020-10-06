@@ -85,7 +85,7 @@ Both of the above examples produce the same output `<img src=".../cambridge_samp
 <img src="https://raw.githubusercontent.com/ai4er-cdt/resources/master/img/cambridge_sample_img.jpg" alt="alt text" title="Title" width="400"/>
 
 Note: 
-* Since the image is rather wide, I have explicitly constrained its width. You can do so by using HTML directly in your Markdown like so:   
+* If you want to resize an image to a certain display size, you can do so by using HTML directly in your Markdown. You can specifiy both the `width` and `height` of the image, or only specify the `width`. Here's an example:   
 `<img src=".../cambridge_sample_img.jpg" alt="alt text" title="Title" width="400"/>`.
 * To add your own images to the wiki, you can either upload them in the main repo under `resources/img/your_image_name.jpg` (`.png` is also supported), or you could do it even more cleanly and directly [clone the wiki's repo and add the images there](http://mikehadlow.blogspot.com/2014/03/how-to-add-images-to-github-wiki.html).
 * GitHub also allows you a hacky way to quickly add screenshot images by dragging and dropping them directly into the markdown editor. This is not recommended for contributing to the Wiki (as other users won't be able to properly edit), but can be useful when adding e.g. a screenshot to a GitHub issue. [Here](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Add-images-to-the-Wiki) is a brief explanation on how to use this feature.
