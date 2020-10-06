@@ -6,8 +6,9 @@ Welcome to the resources wiki!
 * [Code Style Guide: PEP8](https://www.python.org/dev/peps/pep-0008/)
 
 Guides to Libraries:
-  * [Dask Dataframe: Introduction](https://www.youtube.com/watch?v=AT2XtFehFSQ)
+  * [Pandas](https://pandas.pydata.org/pandas-docs/stable/user_guide/10min.html)
   * [Xarray](https://rabernat.github.io/research_computing/xarray.html)
+  * [Dask Dataframe: Introduction](https://www.youtube.com/watch?v=AT2XtFehFSQ)
 
 ## Google Colab
 - [Introduction](https://colab.research.google.com/notebooks/intro.ipynb)
