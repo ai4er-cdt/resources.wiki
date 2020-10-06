@@ -1,6 +1,6 @@
 # Overleaf
 
-Overleaf is great, especially for collaborating with your supervisor. It provides a google-docs type interface and deals with all the annoying parts of LaTeX for you. However for large documents, or when your images have too many components it can compile very slowly.
+[Overleaf](https://www.overleaf.com/) is an online LaTeX editor. It is great for collaborating on LaTeX files with co-authors on a publication, for giving and receiving feedback or for co-editing with your supervisor. It provides an online LaTeX editor and an online pdf display and deals with all the annoying parts of LaTeX for you. For example, you will not have to install LaTeX packages or deal with conflicting installations.It's only downside is that it may be slow to compile for large documents with many images or components. To go around this, you can either use Overleaf's draft mode, or compile your LaTeX files locally. 
 
 # Local
 
