@@ -89,9 +89,25 @@ dog's back.</p>
 ## 4. Links
 
 ## 5. Images
+Image syntax is very much like link syntax.
+
+Here's the inline syntax (titles are optional):
+`![alt text](/path/to/img.jpg "Title")`
+
+And here's the alternative reference-style syntax: 
+```
+![alt text][id]
+[id]: /path/to/img.jpg "Title"
+```
+
+Both of the above examples produce the same output:
+<img src="/path/to/img.jpg" alt="alt text" title="Title" />
+
 
 ## 6. Code
 In a regular paragraph, you can create code span by wrapping text in backtick ( ` ) quotes. To create a multiline codeblock, either wrap your text in three consecutive backticks or indent it by 4 spaces or 1 tab. Here's an example
+
+Markdown example:
 
     ```
     # This is a multiline codeblock
@@ -99,11 +115,11 @@ In a regular paragraph, you can create code span by wrapping text in backtick ( 
         return a + b
     ```
 
-Becomes 
+Output:
 ```
+# This is a multiline codeblock
 def add(a, b):
     return a + b
 ```
-
 
 This makes it easy to use Markdown to write about HTML example code:
