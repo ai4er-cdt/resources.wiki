@@ -10,9 +10,9 @@ Please review this tutorial before you make edits to the wiki.
 For more details on Markdown, visit the official [Markdown documentation](https://daringfireball.net/projects/markdown/). Much of the content here was taken from the [Markdown basics](https://daringfireball.net/projects/markdown/basics) page.
 
 ## Table of contents:
-1. Paragraphs, Headers, Blockquotes
-2. Emphasis
-3. Lists
+1. [Paragraphs, Headers, Blockquotes](https://github.com/ai4er-cdt/resources/wiki/How-to-use-Markdown#2-emphasis)
+2. [Emphasis](https://github.com/ai4er-cdt/resources/wiki/How-to-use-Markdown#2-emphasis)
+3. [Lists](https://github.com/ai4er-cdt/resources/wiki/How-to-use-Markdown#3-lists)
 4. Links
 5. Images
 6. Code
