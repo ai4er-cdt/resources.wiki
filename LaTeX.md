@@ -6,7 +6,7 @@ Overleaf is great, especially for collaborating with your supervisor. It provide
 
 [https://www.latex-project.org/get/](https://www.latex-project.org/get/)
 
-Compiling LaTeX locally is (almost certainnly) faster and won't be affected by your wifi or the Overleaf server going down.
+Compiling LaTeX locally is (almost certainly) faster and won't be affected by your wifi or the Overleaf server going down.
 
 However, you will have to deal with all the bunf files that LaTeX produces, and stop LaTeX complaining about errors. An example of doing this is given below. You will need to run `mkdir aux` and `mkdir output` before you run this script.
 
