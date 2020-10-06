@@ -1,5 +1,5 @@
 ## Navigation
-* [Navigation page](TODO)
+* [Navigation page](https://github.com/ai4er-cdt/resources/wiki)
 
 ## Getting started:
 1. [Start here](TODO)
