@@ -2,9 +2,9 @@
 
 These could be dates and times for weekly meetups, Zoom details shared in Slack
 
-* Journal club: information and Zoom link on #journal-club on slack [needs to be setup]
-* Coffee meetups:
-* Lunch:
+* Journal club: information and Zoom link on `#journal-club` on slack [needs to be setup]
+* Coffee meetups: TBD
+* Lunch: TBD
 
 ## Talks
 Our weekly meeting is run by the Cambridge Environmental Data Science Group (CEDSG): http://talks.cam.ac.uk/show/index/95728
