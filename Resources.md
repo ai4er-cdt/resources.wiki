@@ -2,16 +2,15 @@ Welcome to the resources wiki!
 
 ## Python
 
-* [Basic Introduction Tutorial](https://pythonbasics.org/)
-* [Code Style Guide: PEP8](https://www.python.org/dev/peps/pep-0008/)
+- [Basic Introduction Tutorial](https://pythonbasics.org/)
+- [Code Style Guide: PEP8](https://www.python.org/dev/peps/pep-0008/)
+- [Guide to Environments and Conda](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)
 
 Guides to Libraries:
-  * [NumPy](https://www.freecodecamp.org/news/the-ultimate-guide-to-the-numpy-scientific-computing-library-for-python/)
-  * [Pandas](https://pandas.pydata.org/pandas-docs/stable/user_guide/10min.html)
-  * [Xarray](https://rabernat.github.io/research_computing/xarray.html)
-  * [Dask Dataframe: Introduction](https://www.youtube.com/watch?v=AT2XtFehFSQ)
-
-* [Guide to Environments and Conda](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)
+  - [NumPy](https://www.freecodecamp.org/news/the-ultimate-guide-to-the-numpy-scientific-computing-library-for-python/)
+  - [Pandas](https://pandas.pydata.org/pandas-docs/stable/user_guide/10min.html)
+  - [Xarray](https://rabernat.github.io/research_computing/xarray.html)
+  - [Dask Dataframe: Introduction](https://www.youtube.com/watch?v=AT2XtFehFSQ)
 
 ## Google Colab
 - [Introduction](https://colab.research.google.com/notebooks/intro.ipynb)
