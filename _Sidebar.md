@@ -1,8 +1,8 @@
 ## Navigation
-* [Navigation page](tbc)
+* [Navigation page](TODO)
 
 ## Getting started:
-
-1. [How to use Markdown](https://github.com/ai4er-cdt/resources/wiki/How-to-use-Markdown)
-2. XXX
+1. [Start here](TODO)
+2. [How to use Markdown](https://github.com/ai4er-cdt/resources/wiki/How-to-use-Markdown)
 3. XXX
+4. XXX
