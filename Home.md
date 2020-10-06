@@ -1,4 +1,4 @@
-<img align="right" src=https://raw.githubusercontent.com/ai4er-cdt/resources/master/img/cambridge_university2.svg width=300px>
+[<img align="right" src=https://raw.githubusercontent.com/ai4er-cdt/resources/master/img/cambridge_university2.svg width=300px>](https://ai4er-cdt.esc.cam.ac.uk/)
 
 # Welcome to the AI4ER CDT Wiki!
 This is the wiki for the [Artificial Intelligence for study of Environmental Risk (AI4ER)](https://ai4er-cdt.esc.cam.ac.uk/) Centre for Doctoral Training at the University of Cambridge. We use this wiki as an internal resource to exchange information, code-snippets and links to resources and tutorials. 
