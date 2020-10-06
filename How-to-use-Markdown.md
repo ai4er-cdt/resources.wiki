@@ -7,26 +7,6 @@ Please review this tutorial before you make edits to the wiki.
 
 For more details on Markdown, visit the official [Markdown documentation](https://daringfireball.net/projects/markdown/). Much of the content here was taken from the [Markdown basics](https://daringfireball.net/projects/markdown/basics) page.
 
-## 1. Tables
-The Markdown table syntax is quite simple. There is a handy [online table generator](https://www.tablesgenerator.com/markdown_tables) that you can use to create the code for a Markdown table. 
-
-Note that simple Markdown table syntax does not allow row or cell spanning as well as putting multi-line text in a cell. The first row is always the header followed by an extra line with dashes "-" and optional colons ":" for forcing column alignment. 
-
-| Tables   |      Are      |  Cool |
-|----------|:-------------:|------:|
-| col 1 is |  left-aligned | $1600 |
-| col 2 is |    centered   |   $12 |
-| col 3 is | right-aligned |    $1 |
-
-The code that generates this table is 
-```
-| Tables   |      Are      |  Cool |
-|----------|:-------------:|------:|
-| col 1 is |  left-aligned | $1600 |
-| col 2 is |    centered   |   $12 |
-| col 3 is | right-aligned |    $1 |
-```
-
 ## 1. Paragraphs, Headers, Blockquotes
 
 A paragraph is simply one or more consecutive lines of text, separated by one or more blank lines. (A blank line is any line that looks like a blank line — a line containing nothing but spaces or tabs is considered blank.) Normal paragraphs should not be indented with spaces or tabs.
@@ -129,4 +109,22 @@ def add(a, b):
     return a + b
 ```
 
-This makes it easy to use Markdown to write about HTML example code:
+## 7. Tables
+The Markdown table syntax is quite simple. There is a handy [online table generator](https://www.tablesgenerator.com/markdown_tables) that you can use to create the code for a Markdown table. 
+
+Note that simple Markdown table syntax does not allow row or cell spanning as well as putting multi-line text in a cell. The first row is always the header followed by an extra line with dashes "-" and optional colons ":" for forcing column alignment. 
+
+| Tables   |      Are      |  Cool |
+|----------|:-------------:|------:|
+| col 1 is |  left-aligned | $1600 |
+| col 2 is |    centered   |   $12 |
+| col 3 is | right-aligned |    $1 |
+
+The code that generates this table is 
+```
+| Tables   |      Are      |  Cool |
+|----------|:-------------:|------:|
+| col 1 is |  left-aligned | $1600 |
+| col 2 is |    centered   |   $12 |
+| col 3 is | right-aligned |    $1 |
+```
