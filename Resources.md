@@ -1,8 +1,11 @@
 Welcome to the resources wiki!
 
 ## Python
-* [Dask Dataframe: Introduction](https://www.youtube.com/watch?v=AT2XtFehFSQ)
+
 * [Basic Introduction Tutorial](https://pythonbasics.org/)
+* [Dask Dataframe: Introduction](https://www.youtube.com/watch?v=AT2XtFehFSQ)
+* [Xarray](https://rabernat.github.io/research_computing/xarray.html)
+* [Code Style Guide: PEP8](https://www.python.org/dev/peps/pep-0008/)
 
 ## Google Colab
 - [Introduction](https://colab.research.google.com/notebooks/intro.ipynb)
