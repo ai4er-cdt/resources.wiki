@@ -51,6 +51,7 @@ These resources are ordered by usefulness within each subsection.
 - [Nielsen's online textbook](http://neuralnetworksanddeeplearning.com/) - a fairly mathematical but very readable version of the DL basics
 - [Part 2 of the Deep Learning textbook](http://www.deeplearningbook.org/) - even more detailed version of the above
 - [CS231n (Stanford)](https://cs231n.github.io/convolutional-networks/) - one of the best explanations of neural networks specialised for images
+- [Introduction to LSTMs by Chris Olah](https://colah.github.io/posts/2015-08-Understanding-LSTMs/) - very good explanation with intuition.
 
 #### Code
 - [PyTorch basic tutorial](https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html) - PyTorch is a Python library for neural networks that is the most popular among researchers (due to the clunkiness of Tensorflow, the other popular library)
