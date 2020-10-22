@@ -24,3 +24,6 @@ In addition you can attend these which might be of interest:
 * Climate Seminars within Cambridge: http://talks.cam.ac.uk/show/index/39636
 * Quaternary Discussion Group (QDG): http://talks.cam.ac.uk/show/index/17246
 * Centre for Atmospheric Science (CAS) seminars: https://talks.cam.ac.uk/show/index/8848
+
+## Relevant papers
+[Configuration and intercomparison of deep learning neural models for statistical downscaling](https://gmd.copernicus.org/articles/13/2109/2020/ "Configuration and intercomparison of deep learning neural models for statistical downscaling")
