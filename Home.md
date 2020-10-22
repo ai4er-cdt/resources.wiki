@@ -25,5 +25,9 @@ In addition you can attend these which might be of interest:
 * Quaternary Discussion Group (QDG): http://talks.cam.ac.uk/show/index/17246
 * Centre for Atmospheric Science (CAS) seminars: https://talks.cam.ac.uk/show/index/8848
 
+[climatechange.ai](https://www.climatechange.ai/ "climate change AI") maintains a community calendar [here](https://www.climatechange.ai/community-events "community event") listing relevant conferences and other events
+
 ## Relevant papers
 [Configuration and intercomparison of deep learning neural models for statistical downscaling](https://gmd.copernicus.org/articles/13/2109/2020/ "Configuration and intercomparison of deep learning neural models for statistical downscaling")
+
+[Tackling Climate Change with Machine Learning](https://arxiv.org/pdf/1906.05433.pdf "Tackling Climate Change with Machine Learning")
