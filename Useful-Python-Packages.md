@@ -18,3 +18,6 @@ This page summarizes a variety of useful python packages with a link to the pack
 
 ### 4. Visualization
 1. [Folium](https://python-visualization.github.io/folium/index.html): For creating interactive maps in jupyter notebooks and exporting them to html. Convenient if you have to quickly and interactively visualize spatial data.
+
+### 5. Debugging
+1. [Interactive Python Debugger](https://docs.python.org/3/library/pdb.html): Allows you to walk through your code interactively instead of having to "print-debug". Also works nicely in notebooks.
