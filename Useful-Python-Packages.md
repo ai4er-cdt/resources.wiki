@@ -10,6 +10,7 @@ This page summarizes a variety of useful python packages with a link to the pack
 ### 2. Experimental Logging
 1. [Weights and Biases](https://www.wandb.com/): Provides a framework to track compare and visualize ML experiments. Integrates with all major ML frameworks.
 2. [Sacred](https://sacred.readthedocs.io/en/stable/): General framework to configure, organize, log and reproduce computational experiments (i.e. also physical simulations, not just ML models). Stores all configurations, codefiles and experimental results automatically in a Databse. Can be visualized by using Scared Board.
+3. [Neptune](https://neptune.ai/): TODO
 
 ### 3. Managing Configurations
 1. [Hydra](https://hydra.cc/docs/intro): Allows you to dynamically create a hierarchical configuration. It also allows you to override defaults through config files and the command line. It also allows you to run mutliple runs with different configurations from a simple command line call. Under the hood it creates configuration objects which are OmegaConf DictConfigs (see below).
