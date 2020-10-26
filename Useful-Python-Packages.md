@@ -1,6 +1,9 @@
 # Useful Python Packages
 This page summarizes a variety of useful python packages with a link to the package as well as a short description of what it is useful for.
 
+***
+
+
 ### 1. Data Analysis
 1. [Pandas profiling](https://github.com/pandas-profiling/pandas-profiling): Automatically generates standard data exploration analysis for pandas dataframes (e.g. columns, missing values, histograms, ...) with just one line of code. You can interact with the results direclty in jupyter notebooks or export them as html report. Great for a first look at your data before diving into further analyses.
 
@@ -9,7 +12,8 @@ This page summarizes a variety of useful python packages with a link to the pack
 2. [Sacred](https://sacred.readthedocs.io/en/stable/): General framework to configure, organize, log and reproduce computational experiments (i.e. also physical simulations, not just ML models). Stores all configurations, codefiles and experimental results automatically in a Databse. Can be visualized by using Scared Board.
 
 ### 3. Configuring
-1. [Hydra](https://hydra.cc/docs/intro)
+1. [Hydra](https://hydra.cc/docs/intro):
+2. [OmegaConf](https://omegaconf.readthedocs.io/en/2.0_branch/): YAML based hierarchical configuration system that allows to merge configurations from multiple sources (e.g. files, CLI arugments, environment variables, ...) and creates a consistent API regardless of how the config was generated.
 
 ### 4. Visualization
 1. [Folium](https://python-visualization.github.io/folium/index.html): For creating interactive maps in jupyter notebooks and exporting them to html. Convenient if you have to quickly and interactively visualize spatial data.
