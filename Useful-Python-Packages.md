@@ -12,7 +12,7 @@ This page summarizes a variety of useful python packages with a link to the pack
 2. [Sacred](https://sacred.readthedocs.io/en/stable/): General framework to configure, organize, log and reproduce computational experiments (i.e. also physical simulations, not just ML models). Stores all configurations, codefiles and experimental results automatically in a Databse. Can be visualized by using Scared Board.
 
 ### 3. Configuring
-1. [Hydra](https://hydra.cc/docs/intro):
+1. [Hydra](https://hydra.cc/docs/intro): Allows you to dynamically create a hierarchical configuration. It also allows you to override defaults through config files and the command line. It also allows you to run mutliple runs with different configurations from a simple command line call. Under the hood it creates configuration objects which are OmegaConf DictConfigs (see below).
 2. [OmegaConf](https://omegaconf.readthedocs.io/en/2.0_branch/): YAML based hierarchical configuration system that allows to merge configurations from multiple sources (e.g. files, CLI arugments, environment variables, ...) and creates a consistent API regardless of how the config was generated.
 
 ### 4. Visualization
