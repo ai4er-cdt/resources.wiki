@@ -15,6 +15,8 @@
 
 * [AGU](https://www.agu.org/Plan-for-a-Meeting/AGUMeetings) - 7-11 December 2020 - American Geophysical Union
 
+* [Datathon Spring 2021](https://analytics-club.org/datathon)
+
 * [EGU](https://www.egu.eu/meetings/) - 25-30 April 2021 - European Geosciences
 
 * [AMS](https://annual.ametsoc.org/index.cfm/2021/) - 10-14 January 2021 - American Meteorological Society
