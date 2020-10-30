@@ -12,3 +12,7 @@ In this notebook:
 * decrease overfitting with dropout,
 * decrease overfitting even further with data augmentation, and
 * solve the problem with transfer learning.
+
+## Xarray
+
+[xarray](https://colab.research.google.com/drive/1wX-Rlx8bq3HGLkHHpOwnBuWnvDAgxNsC) Extract data and plot it from CMIP6.
