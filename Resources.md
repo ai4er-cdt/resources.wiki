@@ -58,7 +58,22 @@ Advanced:
 - [Elements of Statistical Learning](https://web.stanford.edu/~hastie/ElemStatLearn/) (Hastie, Tibshirani, Friedman)
 - Machine Learning: A Probabilistic Perspective (Murphy)
  
-  
+### Useful YouTube videos/channels, other podcasts
+- [AI4ESS](https://www.youtube.com/playlist?list=PLbelYhZAAHEIr4iC1FNcPXUUYXI0zg_96)
+- [Reproducibility](https://youtu.be/q_bfyfZGCVY)
+- [Alan Turing Institute YouTube Channel](https://www.youtube.com/c/thealanturinginstituteuk)
+- [Alan Turing Institute Podcasts](https://www.turing.ac.uk/news/turing-podcast)
+- [Cambridge Spark](https://www.youtube.com/channel/UCahjykidQbxUbEVbfN-pd7A)
+- [Microsoft Research Podcasts](https://www.microsoft.com/en-us/research/blog/category/podcast/)
+- [Deep Learning](https://www.youtube.com/watch?v=aircAruvnKk)
+- [Digital Twins: The Next Phase of the AI Revolution?](https://tv.theiet.org/?videoid=13947)
+- [Schrodinger Lecture: Data, Data Everywhere But Let's Stop and Think ](https://www.youtube.com/watch?v=FWO_2N9ML7g)
+- [Artificial Intelligence, the History and Future - with Chris Bishop ](https://www.youtube.com/watch?v=8FHBh_OmdsM)
+- [The Brad Efron Honorary Symposium on LARGE-SCALE INFERENCE - Keith Baggerly](https://www.youtube.com/watch?v=lrm8iEMQZNw)
+- [How statistics lost their power, and why we should fear what comes next ](https://www.theguardian.com/news/audio/2017/feb/06/how-statistics-lost-their-power-and-why-we-should-fear-what-comes-next-podcast)
+- [IBM Watson | Full Q&A | Oxford Union](https://www.youtube.com/watch?v=rXVoRyIGGhU)
+- [Militarizing Your Backyard with Python: Computer Vision and the Squirrel Hordes](https://www.youtube.com/watch?v=QPgqfnKG_T4)
+   
 
 - TODO: Move over Tom's list from Slack
 
