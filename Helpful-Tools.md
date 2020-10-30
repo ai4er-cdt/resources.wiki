@@ -6,3 +6,5 @@
 
 * [ncview](http://meteora.ucsd.edu/~pierce/ncview_home_page.html) A quick tool for viewing `netcdf`s from command line. Unfortunately terrible colormaps. Very quick.
 
+* [Weights and biases](https://www.wandb.com/) Hyperparameter search 
+
