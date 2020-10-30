@@ -43,6 +43,21 @@ Guides to Libraries:
 - [High performance Jupyter](https://github.com/rikturr/high-performance-jupyter) on combining Dask and Rapids in JupyterLab and notebooks (notebooks on github)
 - [Crash course on Machine Learning and Distributed Computing Frameworks in Data-centers](http://dcai.bsc.es/) Basic concepts like performance, parallelism or virtualization, machine learning and data analytics processes, including supervised and unsupervised learning, also neural networks, use cases and exercises on Apache Spark, a platform for distributing data processes, and Intel BigDL, a Spark library optimized for neural network and Deep Learning.
 
+### Free eBooks
+Beginners:
+- [Kaggle](https://www.kaggle.com/general/95287)
+- [The hundred-page machine learning book](http://themlbook.com/wiki/doku.php) (Burkov, with code on GitHub)
+- [IBM Machine Learning for Dummies](https://www.ibm.com/downloads/cas/GB8ZMQZ3)
+- [Introduction to Statistical Learning](http://faculty.marshall.usc.edu/gareth-james/ISL/) (James, Witten, Hastie, Tibshirani)
+
+Advanced:
+- [Information Theory, Inference, and Learning Algorithms](http://www.inference.phy.cam.ac.uk/itila/book.html) (MacKay, 2003)
+- [Gaussian Processes for Machine Learning](http://www.gaussianprocess.org/gpml/chapters/) (Rasmussen and Williams, 2006)
+- [Pattern Recognition and Machine Learning](https://www.microsoft.com/en-us/research/publication/pattern-recognition-machine-learning/) (Bishop, 2006, Spring)
+- [Deep Learning](https://www.deeplearningbook.org/front_matter.pdf) (Goodfellow, Bengio, Courville, 2016, MIT Press)
+- [Elements of Statistical Learning](https://web.stanford.edu/~hastie/ElemStatLearn/) (Hastie, Tibshirani, Friedman)
+- Machine Learning: A Probabilistic Perspective (Murphy)
+ 
   
 
 - TODO: Move over Tom's list from Slack
