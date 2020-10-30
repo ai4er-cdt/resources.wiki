@@ -88,9 +88,6 @@ Advanced:
 - [How statistics lost their power, and why we should fear what comes next ](https://www.theguardian.com/news/audio/2017/feb/06/how-statistics-lost-their-power-and-why-we-should-fear-what-comes-next-podcast)
 - [IBM Watson | Full Q&A | Oxford Union](https://www.youtube.com/watch?v=rXVoRyIGGhU)
 - [Militarizing Your Backyard with Python: Computer Vision and the Squirrel Hordes](https://www.youtube.com/watch?v=QPgqfnKG_T4)
-   
-
-- TODO: Move over Tom's list from Slack
 
 ## Deep Learning
 ### Beginner resources
