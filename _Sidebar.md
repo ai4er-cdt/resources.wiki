@@ -16,4 +16,6 @@
 
 # [Resources](https://github.com/ai4er-cdt/resources/wiki/Resources)
 
+# [Examples](https://github.com/ai4er-cdt/resources/wiki/Worked-Examples-&-Projects)
+
 # [Tools](https://github.com/ai4er-cdt/resources/wiki/Helpful-Tools)
