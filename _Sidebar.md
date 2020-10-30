@@ -12,6 +12,8 @@
 2. [Conferences](https://github.com/ai4er-cdt/resources/wiki/Conferences)
 3. [Lectures](https://github.com/ai4er-cdt/resources/wiki/Cambridge-Lectures)
 
+# [Python](https://github.com/ai4er-cdt/resources/wiki/Useful-Python-Packages)
+
 # [Data](https://github.com/ai4er-cdt/Environmental_Intelligence)
 
 # [Resources](https://github.com/ai4er-cdt/resources/wiki/Resources)
