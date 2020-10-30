@@ -7,7 +7,7 @@ To access it, you must sign up for an account following the instructions here: h
 In the 'What will you be using JASMIN for' box, put something along the lines of:
 _Environmental data analysis tasks forming part of my MRes training in the Artificial Intelligence for Environmental Risk (AI4ER, https://ai4er-cdt.esc.cam.ac.uk/) Centre for Doctoral Training hosted at the University of Cambridge and the British Antarctic Survey._
 
-Once you've confirmed your email address, you'll be asked for some account details, including an SSH Public Key. If you're not sure about this, see here: https://help.jasmin.ac.uk/article/185-generate-ssh-key-pair
+Once you've confirmed your email address, you'll be asked for some account details, including an SSH Public Key. If you're not sure about this, see here: https://help.jasmin.ac.uk/article/185-generate-ssh-key-pair . If using MobaXterm on Windows, first choose a persistent home directory in _Settings/ Configuration / General_ for MobaXterm.
 
 After you have access to JASMIN, you'll want to request access to a few additional services to access their Jupyter Notebook service. Follow instructions here: https://help.jasmin.ac.uk/article/4851-jasmin-notebook-service
 
