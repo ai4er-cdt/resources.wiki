@@ -14,6 +14,8 @@
 
 # [Python](https://github.com/ai4er-cdt/resources/wiki/Useful-Python-Packages)
 
+# [JASMIN](https://github.com/ai4er-cdt/resources/wiki/JASMIN)
+
 # [Data](https://github.com/ai4er-cdt/Environmental_Intelligence)
 
 # [Resources](https://github.com/ai4er-cdt/resources/wiki/Resources)
