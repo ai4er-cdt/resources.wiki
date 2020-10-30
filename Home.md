@@ -11,10 +11,12 @@ If you would like to contribute to the Wiki, please [start here](TODO).
 
 ## Weekly meetings
 
-These could be dates and times for weekly meetups, Zoom details shared in Slack
+These could be dates and times for weekly meetups, Zoom details shared in Slack https://ai4er.slack.com
+
+Virtual space https://gather.town/app/iG3Tkhs6dOT63Fnf/basailab
 
 * Journal club: information and Zoom link on `#journal-club` on slack [needs to be setup]
-* Coffee meetups: TBD
+* Coffee meetups: TBD '#coffeebreak'
 * Lunch: TBD
 
 ## Talks
