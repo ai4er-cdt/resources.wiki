@@ -57,6 +57,21 @@ Advanced:
 - [Deep Learning](https://www.deeplearningbook.org/front_matter.pdf) (Goodfellow, Bengio, Courville, 2016, MIT Press)
 - [Elements of Statistical Learning](https://web.stanford.edu/~hastie/ElemStatLearn/) (Hastie, Tibshirani, Friedman)
 - Machine Learning: A Probabilistic Perspective (Murphy)
+
+### Useful links
+
+- https://madewithml.com/topics/
+- [Distillation of ML publications](https://distill.pub/)
+- [Machinelearning on Reddit](https://www.reddit.com/r/MachineLearning/)
+- [Weights and biases hyperparameter search](https://www.wandb.com/)
+- [Kaggle](https://www.kaggle.com)
+- [The A-Z of AI and Machine Learning: Comprehensive Glossary](https://towardsdatascience.com/the-a-z-of-ai-and-machine-learning-comprehensive-glossary-fb6f0dd8230)
+- [Machine Learning Map](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
+- [Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/)
+- [Towards Data Science](https://towardsdatascience.com/)
+- [Jupyter Notebook Review Tool](https://blog.reviewnb.com/free-for-academia/)
+- [Software Carpentry](https://software-carpentry.org/)
+- [Data Carpentry](https://datacarpentry.org/)
  
 ### Useful YouTube videos/channels, other podcasts
 - [AI4ESS](https://www.youtube.com/playlist?list=PLbelYhZAAHEIr4iC1FNcPXUUYXI0zg_96)
