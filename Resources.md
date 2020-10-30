@@ -32,6 +32,19 @@ Guides to Libraries:
 - [Github](https://github.com/alan-turing-institute/the-turing-way)
 
 ## Machine Learning
+### Free online courses / tutorials
+- [Andrew Ng’s](https://towardsdatascience.com/andrew-ngs-machine-learning-course-in-python-linear-regression-dd04fba8e137) [Machine Learning](https://www.coursera.org/learn/machine-learning) online course on Coursera
+   - [Exercises](https://github.com/scott-hosking/CourseraML) for this course in Python
+   - Course on [YouTube](https://www.youtube.com/playlist?list=PLRJdqdXieSHN0udSvZ-4kwX_Naqs4QJ19) (might make it easier to watch on a TV)
+- [Coursera Machine Learning in Python](https://www.coursera.org/learn/machine-learning-with-python)
+- [Resources](https://acfaul.gnomio.com/) accompanying Anita's book explaining the mathematical workings (ask Anita for access)
+- Harvard [Class Material](http://cs109.github.io/2015/pages/videos.html) (with videos) - recommended by Risa
+- [ML Tutorial: Gaussian Processes, Richard Turner](https://www.youtube.com/watch?v=92-98SYOdlY&t=701s) (YouTube)
+- [High performance Jupyter](https://github.com/rikturr/high-performance-jupyter) on combining Dask and Rapids in JupyterLab and notebooks (notebooks on github)
+- [Crash course on Machine Learning and Distributed Computing Frameworks in Data-centers](http://dcai.bsc.es/) Basic concepts like performance, parallelism or virtualization, machine learning and data analytics processes, including supervised and unsupervised learning, also neural networks, use cases and exercises on Apache Spark, a platform for distributing data processes, and Intel BigDL, a Spark library optimized for neural network and Deep Learning.
+
+  
+
 - TODO: Move over Tom's list from Slack
 
 ## Deep Learning
