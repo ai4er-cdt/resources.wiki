@@ -23,3 +23,5 @@
 # [Examples](https://github.com/ai4er-cdt/resources/wiki/Worked-Examples-&-Projects)
 
 # [Tools](https://github.com/ai4er-cdt/resources/wiki/Helpful-Tools)
+
+# [LaTEX](https://github.com/ai4er-cdt/resources/wiki/LaTeX)
