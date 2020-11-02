@@ -24,4 +24,4 @@
 
 # [Tools](https://github.com/ai4er-cdt/resources/wiki/Helpful-Tools)
 
-# [LaTEX](https://github.com/ai4er-cdt/resources/wiki/LaTeX)
+# [LaTeX](https://github.com/ai4er-cdt/resources/wiki/LaTeX)
