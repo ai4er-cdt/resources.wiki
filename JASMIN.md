@@ -9,6 +9,8 @@ _Environmental data analysis tasks forming part of my MRes training in the Artif
 
 Once you've confirmed your email address, you'll be asked for some account details, including an SSH Public Key. If you're not sure about this, see here: https://help.jasmin.ac.uk/article/185-generate-ssh-key-pair . If using MobaXterm on Windows, first choose a persistent home directory in _Settings/ Configuration / General_ for MobaXterm.
 
+Your account so far is just a profile on the accounts portal but has no privileges. If you intend to use JASMIN computing resources you need to apply for the "jasmin-login" service, which will allow you to connect to JASMIN machines using ssh: https://help.jasmin.ac.uk/article/161-get-login-account
+
 After you have access to JASMIN, you'll want to request access to a few additional services to access their Jupyter Notebook service. Follow instructions here: https://help.jasmin.ac.uk/article/4851-jasmin-notebook-service
 
 The approval process can take a couple of days.
