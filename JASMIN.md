@@ -15,4 +15,4 @@ The approval process can take a couple of days.
 
 Once you have a JASMIN account you can apply to access our 10TB Group Work Space (GWS) shared volume here: https://accounts.jasmin.ac.uk/services/group_workspaces/ai4er/
 
-To submit python scripts to the cluster (LOTUS) this might be useful: http://gws-access.jasmin.ac.uk/public/bas_climate/files/scott/pybsub.py
+To submit python scripts to the batch cluster (LOTUS) this might be useful: http://gws-access.jasmin.ac.uk/public/bas_climate/files/scott/pybsub.py
