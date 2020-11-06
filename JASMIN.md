@@ -25,3 +25,14 @@ JASMIN restricts login access by maintaining an "allow list" of network domains 
 
 Log-in instructions are here: https://help.jasmin.ac.uk/article/187-login. If encountering "Could not add identity "~.ssh/id_rsa_jasmin": agent refused operation", it might already be loaded. Check with `ssh-add -l`. Otherwise, check whether ssh-agent is running with `Get-Service ssh-agent` or if on Windows type services in the command box and look for `OpenSSH Authentication Agent`. If this still does not resolve the problem check whether the permissions on the key file are not too open.
 
+Note that you cannot do any actual work on the login servers. You need to log in to one of the scientific analysis servers https://help.jasmin.ac.uk/article/121-sci-servers. 
+
+## Group Work Spaces (GWS)
+
+The introduction is found here https://help.jasmin.ac.uk/article/199-introduction-to-group-workspaces. https://help.jasmin.ac.uk/article/3839-gws-etiquette describes how information about data in a GWS should be shared. 
+
+## Python 3
+
+This page provides details of the software environments on JASMIN: https://help.jasmin.ac.uk/article/4729-jaspy-envs. Since Python is open source, there are subtle dependencies between package versions. We strongly recommend that you are aware of versions and use `module load jaspy/<python_version>/<release>` for consistency and continuity. If you need a new package, or an updated version, to the Jaspy environments on JASMIN, please follow the procedure as described on the page. You can load different environments and run your code there to check dependencies on versions.
+
+If you are using Matplotlib to visualise data, there is some advice here: https://help.jasmin.ac.uk/article/4733-matplotlib. Especially on the batch server LOTUS, you need to set the rendering backend `matplotlib.use('agg')` before importing `matplotlib.pyplot` (https://matplotlib.org/faq/usage_faq.html#what-is-a-backend). 
