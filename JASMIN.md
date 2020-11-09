@@ -41,6 +41,21 @@ A list of data transfer help pages is here: https://help.jasmin.ac.uk/category/2
 
 ## Python 3
 
-This page provides details of the software environments on JASMIN: https://help.jasmin.ac.uk/article/4729-jaspy-envs. Since Python is open source, there are subtle dependencies between package versions. We strongly recommend that you are aware of versions and use `module load jaspy/<python_version>/<release>` for consistency and continuity. If you need a new package, or an updated version, to the Jaspy environments on JASMIN, please follow the procedure as described on the page. You can load different environments and run your code there to check dependencies on versions.
+This page provides details of the software environments on JASMIN: https://help.jasmin.ac.uk/article/4729-jaspy-envs. Since Python is open source, there are subtle dependencies between package versions. We strongly recommend that you are aware of versions and use `module load jaspy/<python_version>/<release>` for consistency and continuity. If you need a new package, or an updated version, to the `jaspy` environments on JASMIN, please follow the procedure as described on the page. You can load different environments and run your code there to check dependencies on versions.
 
 If you are using Matplotlib to visualise data, there is some advice here: https://help.jasmin.ac.uk/article/4733-matplotlib. Especially on the batch server LOTUS, you need to set the rendering backend `matplotlib.use('agg')` before importing `matplotlib.pyplot` (https://matplotlib.org/faq/usage_faq.html#what-is-a-backend). 
+
+## Jupyter Notebook Service
+
+Instructions are here https://help.jasmin.ac.uk/article/4851-jasmin-notebook-service. An introduction is here https://github.com/cedadev/ceda-notebooks/blob/master/notebooks/intro/notebook-tour.ipynb.
+
+Once you have the JupyterLab interface, the left hand panel will show your home directory. For security reasons, it is not possible for a user to open a notebook from outside of their home directory. Notebooks can access files from the CEDA Archive, and also have read-only access to group workspaces. Launch a new notebook and write the code
+```python
+with open('/gws/nopw/j04/ai4er/wiki_link.txt') as file: # file closed after with block
+    print(file.read())
+```
+to check that you can access the GWS from the notebook service. 
+
+You can execute shell commands in a Python console, or in a Python cell in a notebook by prefixing the line with `!`, e.g. `! ls /gws/nopw/j04/ai4er`. You can copy notebooks into your home directory to work on and run them, e.g. `! cp /gws/nopw/j04/ai4er/notebook-examples $HOME`
+
+TO DO: Provide examples.
