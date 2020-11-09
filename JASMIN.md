@@ -59,3 +59,82 @@ to check that you can access the GWS from the notebook service.
 You can execute shell commands in a Python console, or in a Python cell in a notebook by prefixing the line with `!`, e.g. `! ls /gws/nopw/j04/ai4er`. You can copy notebooks into your home directory to work on and run them, e.g. `! cp /gws/nopw/j04/ai4er/notebook-examples $HOME`
 
 TO DO: Provide examples.
+
+## Available Servers:
+The following servers are available via jasmin, given you have the right permissions:
+- login =  login servers: jasmin-login1.ceda.ac.uk, cems-login1.cems.ac.uk  
+- sci =  scientific analysis servers: jasmin-sci[1-5].ceda.ac.uk, cems-sci[1-2].cems.rl.ac.uk  
+- transfer =  data transfer servers: jasmin-xfer[1-2].ceda.ac.uk, cems-xfer1.cems.rl.ac.uk  
+- LOTUS =  LOTUS batch processing cluster (all cluster nodes)  
+
+For more info on the specification of the scientific analysis servers, see the following table (table taken from [here](https://help.jasmin.ac.uk/article/121-sci-servers))
+<table> 
+ <thead> 
+  <tr> 
+   <td> Server name&nbsp; </td> 
+   <td style="text-align: right;"> Virtual/Physical (OperatingSystem) </td> 
+   <td style="text-align: right;"> &nbsp;Processor model </td> 
+   <td style="text-align: right;"> CPU Cores </td> 
+   <td style="text-align: right;"> RAM (GB) </td> 
+   <td style="text-align: right;"> /tmp (GB) </td> 
+  </tr> 
+ </thead> 
+ <tbody> 
+  <tr> 
+   <td style="text-align: right;"> <a href="//help.jasmin.ac.uk/article/4859-centos7-sci-login-xfer-servers" target="_blank">sci1.jasmin.ac.uk</a><br> </td> 
+   <td style="text-align: right;"> V (CentOS7) </td> 
+   <td style="text-align: right;"> Xeon(R) Silver 4114 CPU @ 2.20GHz </td> 
+   <td style="text-align: right;"> &nbsp;8 </td> 
+   <td style="text-align: right;"> &nbsp; &nbsp;16 </td> 
+   <td style="text-align: right;"> &nbsp; &nbsp; NA<br> </td> 
+  </tr> 
+  <tr> 
+   <td style="text-align: right;"> <a href="//help.jasmin.ac.uk/article/4859-centos7-sci-login-xfer-servers" target="_blank">sci2.jasmin.ac.uk</a><br> </td> 
+   <td style="text-align: right;"> V (CentOS7) </td> 
+   <td style="text-align: right;"> Xeon(R) E5-2630 @ 2.20GHz </td> 
+   <td style="text-align: right;"> &nbsp;8 </td> 
+   <td style="text-align: right;"> &nbsp; &nbsp;16 </td> 
+   <td style="text-align: right;"> &nbsp; &nbsp; NA<br> </td> 
+  </tr> 
+  <tr> 
+   <td style="text-align: right;"> sci3.jasmin.ac.uk </td> 
+   <td style="text-align: right;"> &nbsp;P (CentOS7) </td> 
+   <td style="text-align: right;"> AMD EPYC 7402&nbsp; </td> 
+   <td style="text-align: right;"> &nbsp; &nbsp; 48 </td> 
+   <td style="text-align: right;"> &nbsp; &nbsp; &nbsp;1000 </td> 
+   <td style="text-align: right;"> &nbsp; &nbsp; &nbsp; - &nbsp; &nbsp;<br> </td> 
+  </tr> 
+  <tr> 
+   <td style="text-align: right;"> sci4.jasmin.ac.uk </td> 
+   <td style="text-align: right;"> V (CentOS7) </td> 
+   <td style="text-align: right;"> Xeon E5-2660 @ 2.20GHz </td> 
+   <td style="text-align: right;"> &nbsp;8 </td> 
+   <td style="text-align: right;"> &nbsp; &nbsp;32 </td> 
+   <td style="text-align: right;"> &nbsp; &nbsp; NA </td> 
+  </tr> 
+  <tr> 
+   <td style="text-align: right;"> sci5.jasmin.ac.uk </td> 
+   <td style="text-align: right;"> V (CentOS7) </td> 
+   <td style="text-align: right;"> Intel(R) Xeon(R) CPU E5-2630 v4 @ 2.20GHz </td> 
+   <td style="text-align: right;"> 8 </td> 
+   <td style="text-align: right;"> 32 </td> 
+   <td style="text-align: right;"> NA </td> 
+  </tr> 
+  <tr> 
+   <td style="text-align: right;"> sci6.jasmin.ac.uk </td> 
+   <td style="text-align: right;"> P (CentOS7) </td> 
+   <td style="text-align: right;"> AMD EPYC 7402&nbsp; </td> 
+   <td style="text-align: right;"> 48 </td> 
+   <td style="text-align: right;"> 1000 </td> 
+   <td style="text-align: right;"> - </td> 
+  </tr> 
+  <tr> 
+   <td style="text-align: right;"> sci8.jasmin.ac.uk </td> 
+   <td style="text-align: right;"> P (CentOS7) </td> 
+   <td style="text-align: right;"> Intel(R) Xeon(R) Gold 5118 CPU @ 2.30GHz<br> </td> 
+   <td style="text-align: right;"> 24 </td> 
+   <td style="text-align: right;"> 383. </td> 
+   <td style="text-align: right;"> - </td> 
+  </tr>  
+ </tbody> 
+</table>
