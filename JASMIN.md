@@ -1,4 +1,4 @@
-The JASMIN platform is the Natural Environment Research Council (NERC)'s compute service.
+The JASMIN platform is the Natural Environment Research Council (NERC)'s compute service. If you are interested in its metrics, look here https://mon.jasmin.ac.uk/.
 
 The start of JASMIN's documentation is here: https://help.jasmin.ac.uk/category/158-getting-started. There are [video instructions](https://www.youtube.com/playlist?list=PLhF74YhqhjqlRhR2ACSC32eJ4FHzAstoz).
 
@@ -31,9 +31,13 @@ Note that you cannot do any actual work on the login servers. You need to log in
 
 The introduction is found here https://help.jasmin.ac.uk/article/199-introduction-to-group-workspaces. https://help.jasmin.ac.uk/article/3839-gws-etiquette describes how information about data in a GWS should be shared. Please follow the instruction on directory structure and meta data.
 
-The path for the AI4ER GWS is `/gws/nopw/j04/ai4er`. Members of the UNIX group gws_ai4er have access.
+The path for the AI4ER GWS is `/gws/nopw/j04/ai4er`. Members of the UNIX group gws_ai4er have access. Instructions on creating directories and making contents writable to other users are here https://help.jasmin.ac.uk/article/203-managing-a-gws. Note that the default set of permissions is set to `umask 002` meaning that members of our group can create and modify data files. 
 
-TBD: Showcases can be made accessible to a wider audience via https://help.jasmin.ac.uk/article/202-share-gws-data-via-http
+TO DO: Showcases can be made accessible to a wider audience via https://help.jasmin.ac.uk/article/202-share-gws-data-via-http. Back-up arrangements.
+
+### Data transfer
+
+A list of data transfer help pages is here: https://help.jasmin.ac.uk/category/217-data-transfer. A list of transfer servers is here: https://help.jasmin.ac.uk/article/192-transfer-servers. `rsync` (https://help.jasmin.ac.uk/article/3810-data-transfer-tools-rsync-scp-sftp) is recommended, because it is simple and generally applicable. Remember `-v` for verbose, `-r` recursive for directories.
 
 ## Python 3
 
