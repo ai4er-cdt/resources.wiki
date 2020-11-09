@@ -21,9 +21,9 @@ The approval process can take a couple of days.
 
 ## Logging in
 
-JASMIN restricts login access by maintaining an "allow list" of network domains which are allowed to make SSH connections to the JASMIN login gateways. All .ac.uk network domains are already registered. Thus access JASMIN from an .ac.uk network: https://help.jasmin.ac.uk/article/190-check-network-details. If connecting from home, connect to your institution before making an outgoing SSH connection to JASMIN a server.
+JASMIN restricts login access by maintaining an "allow list" of network domains which are allowed to make SSH connections to the JASMIN login gateways. All .ac.uk network domains are already registered. Thus access JASMIN from an .ac.uk network: https://help.jasmin.ac.uk/article/190-check-network-details. If connecting from home, connect to your institution before making an outgoing SSH connection to a JASMIN login server.
 
-Log-in instructions are here: https://help.jasmin.ac.uk/article/187-login. If encountering "Could not add identity "~.ssh/id_rsa_jasmin": agent refused operation", it might already be loaded. Check with `ssh-add -l`. Otherwise, check whether ssh-agent is running with `Get-Service ssh-agent` or if on Windows type services in the command box and look for `OpenSSH Authentication Agent`. If this still does not resolve the problem check whether the permissions on the key file are not too open.
+Log-in instructions are here: https://help.jasmin.ac.uk/article/187-login. If encountering "Could not add identity "~.ssh/id_rsa_jasmin": agent refused operation", it might already be loaded. Check with `ssh-add -l`. Otherwise, check whether ssh-agent is running with `Get-Service ssh-agent` or if on Windows type services in the command box and look for `OpenSSH Authentication Agent`. If this still does not resolve the problem check whether the permissions on the key file are not too open. Further trouble shooting https://help.jasmin.ac.uk/article/848-login-problems.
 
 Note that you cannot do any actual work on the login servers. You need to log in to one of the scientific analysis servers https://help.jasmin.ac.uk/article/121-sci-servers. 
 
