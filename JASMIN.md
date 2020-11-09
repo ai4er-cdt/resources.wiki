@@ -29,7 +29,11 @@ Note that you cannot do any actual work on the login servers. You need to log in
 
 ## Group Work Spaces (GWS)
 
-The introduction is found here https://help.jasmin.ac.uk/article/199-introduction-to-group-workspaces. https://help.jasmin.ac.uk/article/3839-gws-etiquette describes how information about data in a GWS should be shared. 
+The introduction is found here https://help.jasmin.ac.uk/article/199-introduction-to-group-workspaces. https://help.jasmin.ac.uk/article/3839-gws-etiquette describes how information about data in a GWS should be shared. Please follow the instruction on directory structure and meta data.
+
+The path for the AI4ER GWS is `/gws/nopw/j04/ai4er`. Members of the UNIX group gws_ai4er have access.
+
+TBD: Showcases can be made accessible to a wider audience via https://help.jasmin.ac.uk/article/202-share-gws-data-via-http
 
 ## Python 3
 
