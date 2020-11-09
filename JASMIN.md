@@ -19,6 +19,10 @@ Another service to apply for is the Jupyter Notebook service. Follow instruction
 
 The approval process can take a couple of days.
 
+## CEDA
+
+To access the CEDA data archive (https://help.jasmin.ac.uk/article/3838-ceda-archive) you need a CEDA account. You register here https://services.ceda.ac.uk/cedasite/register/info/. After this you need to link your CEDA account to your JASMIN account. To do so, when logged into the JASMIN account portal and on your profile page, click the "link now" button. Once linked you are a member of the Unix group `open`. To check just type `groups`. You can apply for access to further data sets. https://help.ceda.ac.uk/article/137-ceda-data-catalogue describes how to use the CEDA data catalogue.
+
 ## Logging in
 
 JASMIN restricts login access by maintaining an "allow list" of network domains which are allowed to make SSH connections to the JASMIN login gateways. All .ac.uk network domains are already registered. Thus access JASMIN from an .ac.uk network: https://help.jasmin.ac.uk/article/190-check-network-details. If connecting from home, connect to your institution before making an outgoing SSH connection to a JASMIN login server.
@@ -47,7 +51,7 @@ If you are using Matplotlib to visualise data, there is some advice here: https:
 
 ## Jupyter Notebook Service
 
-Instructions are here https://help.jasmin.ac.uk/article/4851-jasmin-notebook-service. An introduction is here https://github.com/cedadev/ceda-notebooks/blob/master/notebooks/intro/notebook-tour.ipynb.
+Instructions are here https://help.jasmin.ac.uk/article/4851-jasmin-notebook-service. An introduction is here https://github.com/cedadev/ceda-notebooks/blob/master/notebooks/intro/notebook-tour.ipynb. 
 
 Once you have the JupyterLab interface, the left hand panel will show your home directory. For security reasons, it is not possible for a user to open a notebook from outside of their home directory. Notebooks can access files from the CEDA Archive, and also have read-only access to group workspaces. Launch a new notebook and write the code
 ```python
@@ -56,9 +60,10 @@ with open('/gws/nopw/j04/ai4er/wiki_link.txt') as file: # file closed after with
 ```
 to check that you can access the GWS from the notebook service. 
 
-You can execute shell commands in a Python console, or in a Python cell in a notebook by prefixing the line with `!`, e.g. `! ls /gws/nopw/j04/ai4er`. You can copy notebooks into your home directory to work on and run them, e.g. `! cp /gws/nopw/j04/ai4er/notebook-examples $HOME`
+You can execute shell commands in a Python console, or in a Python cell in a notebook by prefixing the line with `!`, e.g. `! ls /gws/nopw/j04/ai4er`. You can copy notebooks into your home directory to work on and run them, e.g. `! cp /gws/nopw/j04/ai4er/notebook-examples/plot_polar_era5_hourly_mslp_t2m_and_uv10.ipynb $HOME`. 
 
-TO DO: Provide examples.
+`plot_polar_era5_hourly_mslp_t2m_and_uv10.ipynb` makes a polar stereographic plot of ERA5 hourly MSLP, 2m temperature and/or 10m wind
+Further example notebooks are at https://github.com/cedadev/ceda-notebooks/blob/master/notebooks. Remember that you need a linked CEDA account.
 
 ## Available Servers:
 The following servers are available via jasmin, given you have the right permissions:
