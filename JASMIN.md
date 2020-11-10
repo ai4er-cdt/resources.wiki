@@ -62,7 +62,7 @@ to check that you can access the GWS from the notebook service.
 
 You can execute shell commands in a Python console, or in a Python cell in a notebook by prefixing the line with `!`, e.g. `! ls /gws/nopw/j04/ai4er`. You can copy notebooks into your home directory to work on and run them, e.g. `! cp /gws/nopw/j04/ai4er/notebook-examples/plot_polar_era5_hourly_mslp_t2m_and_uv10.ipynb $HOME`. 
 
-`plot_polar_era5_hourly_mslp_t2m_and_uv10.ipynb` makes a polar stereographic plot of ERA5 hourly MSLP, 2m temperature and/or 10m wind
+`plot_polar_era5_hourly_mslp_t2m_and_uv10.ipynb` (kindly provided by Tony Phillips) makes a polar stereographic plot of ERA5 hourly MSLP, 2m temperature and/or 10m wind
 Further example notebooks are at https://github.com/cedadev/ceda-notebooks/blob/master/notebooks. Remember that you need a linked CEDA account.
 
 ## Available Servers:
