@@ -6,12 +6,14 @@ Welcome to the resources wiki!
 - [Guide to Environments and Conda](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)
 - [Jupyter Notebooks Guide](https://www.dataquest.io/blog/jupyter-notebook-tutorial/)
   - [Advanced Jupyter Notebooks](https://www.dataquest.io/blog/advanced-jupyter-notebooks-tutorial/)
+- [NumFocus Courses Catalog](https://academy.numfocus.org/catalog/)
 
 Guides to Libraries:
   - [NumPy](https://www.freecodecamp.org/news/the-ultimate-guide-to-the-numpy-scientific-computing-library-for-python/)
   - [Pandas](https://pandas.pydata.org/pandas-docs/stable/user_guide/10min.html)
   - [Xarray](https://rabernat.github.io/research_computing/xarray.html)
   - [Dask Dataframe: Introduction](https://www.youtube.com/watch?v=AT2XtFehFSQ)
+
 
 ## Google Colab
 - [Introduction](https://colab.research.google.com/notebooks/intro.ipynb)
