@@ -16,7 +16,7 @@ These could be dates and times for weekly meetups, Zoom details shared in Slack 
 Virtual space https://gather.town/app/iG3Tkhs6dOT63Fnf/basailab 
 
 * Journal club: information and Zoom link on `#esrg` on slack
-* Coffee meetups: 2pm on Thursday at link above '#coffeebreak'
+* Coffee meetups: 2pm on Thursday at link above `#coffeebreak`
 * Lunch: TBD
 
 ## Talks
