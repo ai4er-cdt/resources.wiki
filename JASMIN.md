@@ -2,6 +2,16 @@ The JASMIN platform is the Natural Environment Research Council (NERC)'s compute
 
 The start of JASMIN's documentation is here: https://help.jasmin.ac.uk/category/158-getting-started. There are [video instructions](https://www.youtube.com/playlist?list=PLhF74YhqhjqlRhR2ACSC32eJ4FHzAstoz).
 
+**Note: in the process of being updated:** This [GitHub](https://github.com/cedadev/jasmin-workshop) has recordings for various workshops with accompanying exercises, in particular:
+* Accessing and using the JASMIN “scientific analyis” severs
+* Copy data to JASMIN to share with collaborators
+* Processing on the scientific analysis servers
+* A script to extract 1 variable from a file in the CEDA Archive
+* Batch run a script on LOTUS
+* Choosing the right storage for your workflow
+* Manage a multi-step workflow
+* Building your own Python 3 environment
+
 ## Account and services
 
 To access JASMIN, you must sign up for an account following the instructions here: https://help.jasmin.ac.uk/article/4435-get-a-jasmin-account
