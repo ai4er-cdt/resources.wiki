@@ -64,6 +64,8 @@ Advanced:
 
 - https://madewithml.com/topics/
 - [Distillation of ML publications](https://distill.pub/)
+- [Archive Sanity](http://www.arxiv-sanity.com/)
+- [Papers with Code](https://paperswithcode.com/)
 - [Machinelearning on Reddit](https://www.reddit.com/r/MachineLearning/)
 - [Weights and biases hyperparameter search](https://www.wandb.com/)
 - [Kaggle](https://www.kaggle.com)
