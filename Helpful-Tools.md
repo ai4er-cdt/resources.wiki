@@ -8,3 +8,5 @@
 
 * [Weights and biases](https://www.wandb.com/) Hyperparameter search 
 
+* [WebPlotDigitizer](https://automeris.io/WebPlotDigitizer/) - lets you extract data from a graph. Approximately infinitely faster than acquiring data that is 'available on request'.
+
