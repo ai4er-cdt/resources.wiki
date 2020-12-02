@@ -12,6 +12,8 @@ The start of JASMIN's documentation is here: https://help.jasmin.ac.uk/category/
 * Manage a multi-step workflow
 * Building your own Python 3 environment
 
+[Warwick HPC for Data Science video lecture series](https://warwick.ac.uk/research/rtp/sc/rse/training/hpcdatasci)
+
 ## Account and services
 
 To access JASMIN, you must sign up for an account following the instructions here: https://help.jasmin.ac.uk/article/4435-get-a-jasmin-account
