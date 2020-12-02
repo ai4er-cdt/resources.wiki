@@ -28,6 +28,9 @@ Guides to Libraries:
 ## GitHub
 - [Basics](https://rogerdudler.github.io/git-guide/) 
 
+## HPC
+ - [Warwick HPC for Data Science video lecture series](https://warwick.ac.uk/research/rtp/sc/rse/training/hpcdatasci)
+
 ## Reproducibilty
 - [Book](https://the-turing-way.netlify.app/welcome)
 - [Video](https://youtu.be/q_bfyfZGCVY)
