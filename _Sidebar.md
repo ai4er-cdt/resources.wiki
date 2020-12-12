@@ -20,6 +20,8 @@
 
 # [Resources](https://github.com/ai4er-cdt/resources/wiki/Resources)
 
+# [EVT](https://github.com/ai4er-cdt/resources/wiki/EVT)
+
 # [Examples](https://github.com/ai4er-cdt/resources/wiki/Worked-Examples-&-Projects)
 
 # [Tools](https://github.com/ai4er-cdt/resources/wiki/Helpful-Tools)
