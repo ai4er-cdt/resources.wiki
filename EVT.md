@@ -1,6 +1,6 @@
 # Extreme Value Theory
 
-Extreme value theory (EVT) is the mathematical underpinning for studying extreme events, and therefore risks, in the same way that probability theory more generally provides our mathematical understanding of uncertainty. Unfortunately, as of 2020, there are no courses at the University of Cambridge teach EVT, and so students in this CDT will have to teach themselves and one-another using external resources.
+Extreme value theory (EVT) is the mathematical underpinning for studying extreme events, and therefore risks, in the same way that probability theory more generally provides our mathematical understanding of uncertainty. Unfortunately, as of 2020, there are no courses at the University of Cambridge that teach EVT, and so students in this CDT will have to teach themselves and one-another using external resources.
 
 Some takeaways from EVT are:
  - You always need more data than you think.
@@ -26,7 +26,7 @@ Coronavirus:
 - <https://arxiv.org/abs/2007.16096>
 - <https://www.endcoronavirus.org/>
 
-Experts on Twitter:
+Experts on Twitter *These people got the pandemic right back in January, and deserve infinitely more respect than the WHO*:
  - Nassim Nicholas Taleb @nntaleb
  - Yaneer Bar-Yam @yaneerbaryam
  - Joe Norman @normonics
