@@ -26,3 +26,7 @@ Coronavirus:
 - <https://arxiv.org/abs/2007.16096>
 - <https://www.endcoronavirus.org/>
 
+Experts on Twitter:
+ - Nassim Nicholas Taleb @nntaleb
+ - Yaneer Bar-Yam @yaneerbaryam
+ - Joe Norman @normonics
