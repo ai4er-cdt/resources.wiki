@@ -24,3 +24,5 @@
 * [AMS Hurricanes + Tropical Meteorology](https://www.ametsoc.org/index.cfm/ams/meetings-events/ams-meetings/34th-conference-on-hurricanes-and-tropical-meteorology/) - 09–14 May 2021
 
 * [EVA](https://imstat.org/meetings-calendar/eva-2021/) - 28 Jun-2 Jul 2021 - Extreme Value Analysis
+
+* [EVAN Orlando May 2022](https://evan2022.weebly.com/) - Extreme Value Analysis
