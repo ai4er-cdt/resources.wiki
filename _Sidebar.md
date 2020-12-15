@@ -16,6 +16,8 @@
 
 # [JASMIN](https://github.com/ai4er-cdt/resources/wiki/JASMIN)
 
+# [Descartes Labs](https://github.com/ai4er-cdt/resources/wiki/Descartes-Labs)
+
 # [Data](https://github.com/ai4er-cdt/Environmental_Intelligence)
 
 # [Resources](https://github.com/ai4er-cdt/resources/wiki/Resources)
