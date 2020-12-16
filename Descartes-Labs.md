@@ -1,6 +1,6 @@
 ## Sign up
 
-Please sign up with your university email address at [iam.descarteslabs.com](iam.descarteslabs.com). You need to log in once to accept the terms and conditions. The tools available then are extremely limited by default. Once you signed up, please email the office that you have done so. We forward the emails altogether to Descartes Labs who will then give us as a group access to their APIs, non-programmatic interfaces, their catalog products with several satellite imagery sources, and the hosted Workbench development environment.
+Please sign up with your university email address at [iam.descarteslabs.com](https://iam.descarteslabs.com). You need to log in once to accept the terms and conditions. The tools available then are extremely limited by default. Once you signed up, please email the office that you have done so. We forward the emails altogether to Descartes Labs who will then give us as a group access to their APIs, non-programmatic interfaces, their catalog products with several satellite imagery sources, and the hosted Workbench development environment.
 
 ## Getting started:
 
