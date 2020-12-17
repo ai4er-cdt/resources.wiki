@@ -19,7 +19,8 @@ The start of [JASMIN's documentation](https://help.jasmin.ac.uk/category/158-get
 To access JASMIN, you must sign up for an account following the instructions here: https://help.jasmin.ac.uk/article/4435-get-a-jasmin-account
 
 In the 'What will you be using JASMIN for' box, put something along the lines of:
-_Environmental data analysis tasks forming part of my MRes training in the Artificial Intelligence for Environmental Risk (AI4ER, https://ai4er-cdt.esc.cam.ac.uk/) Centre for Doctoral Training hosted at the University of Cambridge and the British Antarctic Survey._
+> Environmental data analysis tasks forming part of my MRes training in the Artificial Intelligence for Environmental Risk (AI4ER, https://ai4er-cdt.esc.cam.ac.uk/) Centre for Doctoral Training hosted at the University of Cambridge and the British Antarctic Survey.  
+> My supervisor is SUPERVISOR_NAME (SUPERVISOR_CRS_ID@cam.ac.uk).
 
 Once you've confirmed your email address, you'll be asked for some account details, including an SSH Public Key. If you do not yet have an SSH Public key [follow this guide to set up an SSH key pair](https://help.jasmin.ac.uk/article/185-generate-ssh-key-pair). If using [MobaXterm](https://mobaxterm.mobatek.net/documentation.html) on Windows, first choose a persistent home directory in _Settings/ Configuration / General_ for MobaXterm as explained [here]((https://help.jasmin.ac.uk/article/4832-mobaxterm, ).
 
