@@ -7,7 +7,7 @@ Some takeaways from EVT are:
    - Convergence under fat tails using the law of large numbers will probably take a long time.
    - Precaution is justified in such cases.
    - In a fat tailed distribution most observations are below the mean.
- - Most data in a normal time series contains no information about risk.
+ - Most data in a time series contains no information about risk.
  - The world is not Gaussian and such approximations can be dangerous.
 
 Resources:
