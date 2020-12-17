@@ -1,6 +1,6 @@
-The JASMIN platform is the Natural Environment Research Council (NERC)'s compute service. If you are interested in its metrics, look here https://mon.jasmin.ac.uk/.
+The JASMIN platform is the Natural Environment Research Council (NERC)'s compute service. If you are interested in its metrics, look [here] (https://mon.jasmin.ac.uk/).
 
-The start of JASMIN's documentation is here: https://help.jasmin.ac.uk/category/158-getting-started. There are [video instructions](https://www.youtube.com/playlist?list=PLhF74YhqhjqlRhR2ACSC32eJ4FHzAstoz).
+The start of [JASMIN's documentation](https://help.jasmin.ac.uk/category/158-getting-started) is here. There are [video instructions](https://www.youtube.com/playlist?list=PLhF74YhqhjqlRhR2ACSC32eJ4FHzAstoz).
 
 **Note: in the process of being updated:** This [GitHub](https://github.com/cedadev/jasmin-workshop) has recordings for various workshops with accompanying exercises, in particular:
 * Accessing and using the JASMIN “scientific analyis” severs
@@ -14,7 +14,7 @@ The start of JASMIN's documentation is here: https://help.jasmin.ac.uk/category/
 
 [Warwick HPC for Data Science video lecture series](https://warwick.ac.uk/research/rtp/sc/rse/training/hpcdatasci)
 
-## Account and services
+## 1. Signing up for JASMIN access - Account and services
 
 To access JASMIN, you must sign up for an account following the instructions here: https://help.jasmin.ac.uk/article/4435-get-a-jasmin-account
 
@@ -31,19 +31,19 @@ Another service to apply for is the Jupyter Notebook service. Follow instruction
 
 The approval process can take a couple of days.
 
-## CEDA
+## 2. Signing up for CEDA access
 
 To access the CEDA data archive (https://help.jasmin.ac.uk/article/3838-ceda-archive) you need a CEDA account. You register here https://services.ceda.ac.uk/cedasite/register/info/. After this you need to link your CEDA account to your JASMIN account. To do so, when logged into the JASMIN account portal and on your profile page, click the "link now" button. Once linked you are a member of the Unix group `open`. To check just type `groups`. You can apply for access to further data sets. https://help.ceda.ac.uk/article/137-ceda-data-catalogue describes how to use the CEDA data catalogue.
 
-## Logging in
+## 3. Logging in to JASMIN servers
 
-JASMIN restricts login access by maintaining an "allow list" of network domains which are allowed to make SSH connections to the JASMIN login gateways. All .ac.uk network domains are already registered. Thus access JASMIN from an .ac.uk network: https://help.jasmin.ac.uk/article/190-check-network-details. If connecting from home, connect to your institution before making an outgoing SSH connection to a JASMIN login server.
+JASMIN restricts login access by maintaining an "allow list" of network domains which are allowed to make SSH connections to the JASMIN login gateways. All .ac.uk network domains are already registered. Thus access JASMIN from an .ac.uk network: https://help.jasmin.ac.uk/article/190-check-network-details. If connecting from home, connect to your institution via VPN before making an outgoing SSH connection to a JASMIN login server. The wiki page on the [Cambridge VPN](https://github.com/ai4er-cdt/resources/wiki/Cambridge-VPN#2-setting-up) will help you in setting up the VPN service on your device if you have not set it up yet.
 
 Log-in instructions are here: https://help.jasmin.ac.uk/article/187-login. If encountering "Could not add identity "~.ssh/id_rsa_jasmin": agent refused operation", it might already be loaded. Check with `ssh-add -l`. Otherwise, check whether ssh-agent is running with `Get-Service ssh-agent` or if on Windows type services in the command box and look for `OpenSSH Authentication Agent`. If this still does not resolve the problem check whether the permissions on the key file are not too open. Further trouble shooting https://help.jasmin.ac.uk/article/848-login-problems.
 
 Note that you cannot do any actual work on the login servers. You need to log in to one of the scientific analysis servers https://help.jasmin.ac.uk/article/121-sci-servers. 
 
-## Group Work Spaces (GWS)
+## 4. Group Work Spaces (GWS)
 
 The introduction is found here https://help.jasmin.ac.uk/article/199-introduction-to-group-workspaces. https://help.jasmin.ac.uk/article/3839-gws-etiquette describes how information about data in a GWS should be shared. Please follow the instruction on directory structure and meta data.
 
@@ -51,17 +51,17 @@ The path for the AI4ER GWS is `/gws/nopw/j04/ai4er`. Members of the UNIX group g
 
 TO DO: Showcases can be made accessible to a wider audience via https://help.jasmin.ac.uk/article/202-share-gws-data-via-http. Back-up arrangements.
 
-### Data transfer
+### 4.1 Data transfer
 
 A list of data transfer help pages is here: https://help.jasmin.ac.uk/category/217-data-transfer. A list of transfer servers is here: https://help.jasmin.ac.uk/article/192-transfer-servers. `rsync` (https://help.jasmin.ac.uk/article/3810-data-transfer-tools-rsync-scp-sftp) is recommended, because it is simple and generally applicable. Remember `-v` for verbose, `-r` recursive for directories.
 
-## Python 3
+## 5. Python 3
 
 This page provides details of the software environments on JASMIN: https://help.jasmin.ac.uk/article/4729-jaspy-envs. Since Python is open source, there are subtle dependencies between package versions. We strongly recommend that you are aware of versions and use `module load jaspy/<python_version>/<release>` for consistency and continuity. If you need a new package, or an updated version, to the `jaspy` environments on JASMIN, please follow the procedure as described on the page. You can load different environments and run your code there to check dependencies on versions.
 
 If you are using Matplotlib to visualise data, there is some advice here: https://help.jasmin.ac.uk/article/4733-matplotlib. Especially on the batch server LOTUS, you need to set the rendering backend `matplotlib.use('agg')` before importing `matplotlib.pyplot` (https://matplotlib.org/faq/usage_faq.html#what-is-a-backend). 
 
-## Jupyter Notebook Service
+## 6. Jupyter Notebook Service
 
 Instructions are here https://help.jasmin.ac.uk/article/4851-jasmin-notebook-service. An introduction is here https://github.com/cedadev/ceda-notebooks/blob/master/notebooks/intro/notebook-tour.ipynb. 
 
@@ -77,7 +77,7 @@ You can execute shell commands in a Python console, or in a Python cell in a not
 `plot_polar_era5_hourly_mslp_t2m_and_uv10.ipynb` (kindly provided by Tony Phillips) makes a polar stereographic plot of ERA5 hourly MSLP, 2m temperature and/or 10m wind
 Further example notebooks are at https://github.com/cedadev/ceda-notebooks/blob/master/notebooks. Remember that you need a linked CEDA account.
 
-## Available Servers:
+## 7. Available Servers:
 The following servers are available via jasmin, given you have the right permissions:
 - login =  login servers: jasmin-login1.ceda.ac.uk, cems-login1.cems.ac.uk  
 - sci =  scientific analysis servers: jasmin-sci[1-5].ceda.ac.uk, cems-sci[1-2].cems.rl.ac.uk  
