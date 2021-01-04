@@ -1,5 +1,3 @@
-#SSH into JASMIN:
-
 ## Purpose:
 This quick guide explains how to set up a convenient SSH access to Jasmin (via the SSH config file and proxy jumps) that makes developing on Jasmin feel like you're developing on your local machine.
 
