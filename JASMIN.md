@@ -24,17 +24,17 @@ In the 'What will you be using JASMIN for' box, put something along the lines of
 
 Once you've confirmed your email address, you'll be asked for some account details, including an SSH Public Key. If you do not yet have an SSH Public key [follow this guide to set up an SSH key pair](https://help.jasmin.ac.uk/article/185-generate-ssh-key-pair). If using [MobaXterm](https://mobaxterm.mobatek.net/documentation.html) on Windows, first choose a persistent home directory in _Settings/ Configuration / General_ for MobaXterm as explained [here]((https://help.jasmin.ac.uk/article/4832-mobaxterm, ).
 
-Your account so far is just a profile on the accounts portal but has no privileges. If you intend to use JASMIN computing resources you need to apply for the `jasmin-login` service, which will allow you to connect to JASMIN machines using ssh: https://help.jasmin.ac.uk/article/161-get-login-account. When asked for supporting information provide the same information as when applying for the account. This service allocates you a home area of 100GB, and you can access the login servers using SSH. You can submit jobs to LOTUS using the batch scheduler SLURM. To submit python scripts, this might be useful: http://gws-access.jasmin.ac.uk/public/bas_climate/files/scott/pybsub.py
+Your account so far is just a profile on the accounts portal but has no privileges. If you intend to use JASMIN computing resources you need to apply for the `jasmin-login` service, which will allow you to connect to JASMIN machines using [ssh](https://help.jasmin.ac.uk/article/161-get-login-account). When asked for supporting information provide the same information as when applying for the account. This service allocates you a home area of 100GB, and you can access the login servers using SSH. You can submit jobs to LOTUS using the batch scheduler SLURM. To submit python scripts, this [example of submitting a script](http://gws-access.jasmin.ac.uk/public/bas_climate/files/scott/pybsub.py) might be useful.
 
-You can apply to access our 10TB Group Work Space (GWS) following these instructions https://help.jasmin.ac.uk/article/3801-apply-for-access-to-a-gws-new searching for ai4er or follow this link https://accounts.jasmin.ac.uk/services/group_workspaces/ai4er/. For supporting information provide the same information as when applying for the account.
+You can apply to access our 10TB Group Work Space (GWS) following [these instructions](https://help.jasmin.ac.uk/article/3801-apply-for-access-to-a-gws). The [ai4er group work space](https://accounts.jasmin.ac.uk/account/login/?next=/services/group_workspaces/ai4er/) can be found by searching for ai4er or following [this link](https://accounts.jasmin.ac.uk/services/group_workspaces/ai4er/). For supporting information provide the same information as when applying for the account.
 
-Another service to apply for is the Jupyter Notebook service. Follow instructions here: https://help.jasmin.ac.uk/article/4851-jasmin-notebook-service.
+Another service to apply for is the Jupyter Notebook service. Follow [instructions here](https://help.jasmin.ac.uk/article/4851-jasmin-notebook-service).
 
 The approval process can take a couple of days.
 
 ## 2. Signing up for CEDA access
 
-To access the CEDA data archive (https://help.jasmin.ac.uk/article/3838-ceda-archive) you need a CEDA account. You register here https://services.ceda.ac.uk/cedasite/register/info/. After this you need to link your CEDA account to your JASMIN account. To do so, when logged into the JASMIN account portal and on your profile page, click the "link now" button. Once linked you are a member of the Unix group `open`. To check just type `groups`. You can apply for access to further data sets. https://help.ceda.ac.uk/article/137-ceda-data-catalogue describes how to use the CEDA data catalogue.
+To access the [CEDA data archive](https://help.jasmin.ac.uk/article/3838-ceda-archive) you need a CEDA account. You register [here](https://services.ceda.ac.uk/cedasite/register/info/). After this you need to link your CEDA account to your JASMIN account. To do so, when logged into the JASMIN account portal and on your profile page, click the "link now" button. Once linked you are a member of the Unix group `open`. To check just type `groups`. You can apply for access to further data sets. This [post describes how to use the CEDA data catalogue](https://help.ceda.ac.uk/article/137-ceda-data-catalogue).
 
 ## 3. Logging in to JASMIN servers
 
@@ -156,3 +156,6 @@ For more info on the specification of the scientific analysis servers, see the f
   </tr>  
  </tbody> 
 </table>
+
+# 8. Convenient SSH access:
+This [quick guide explains how to set up a convenient SSH access to Jasmin](https://github.com/ai4er-cdt/resources/wiki/Convenient-SSH-access-to-Jasmin) (via the SSH config file and proxy jumps) that makes developing on Jasmin feel like you're developing on your local machine.
