@@ -9,11 +9,11 @@ This quick guide explains how to set up a convenient SSH access to Jasmin (via t
 
 ## Guide:
 
-1) Set up VPN for home office
+### 1) Set up VPN for home office
 This step is only needed, if you are using JASMIN from outside the university network (e.g. from your home). As long as you're logged into `eduroam` or the university or college wifi, you do not need a VPN and can ignore this step. 
 This [brief tutorial on the Cambridge VPN](https://github.com/ai4er-cdt/resources/wiki/Cambridge-VPN#2-setting-up) will help you to set up the VPN if you have not already done so.
 
-2) Set up SSH on Jasmin
+### 2) Set up SSH on Jasmin
 Next, you will need to set up SSH access to Jasmin. If you have already uploaded an SSH key to your Jasmin account, you can skip this step.
 
 To generate a new SSH key, use: 
@@ -22,7 +22,7 @@ To generate a new SSH key, use:
 There's a private key (`id_rsa_jasmin`) and a public key (`id_rsa_jasmin.pub`) file. 
 Next, upload the content of the `id_rsa_jasmin.pub` file (PUBLIC KEY ONLY!) on your JASMIN profile [here](https://accounts.jasmin.ac.uk/account/login/?next=/account/profile/). You can simply paste it in the "SSH key" section.
 
-3) Add ssh key to keychain
+### 3) Add ssh key to keychain
 Next, we need to add the ssh key to the key chain. This can be done with the commands
 ```
 	eval $(ssh-agent -s)          # starts SSH agent
@@ -32,7 +32,7 @@ Next, we need to add the ssh key to the key chain. This can be done with the com
 	ssh-add -l                    # If successful you should see the name of your key after this command
 ```
 	
-4) SSH into login server
+### 4) SSH into login server
 To log into jasmin, you can now simply use this command (`username` is your jasmin username)
 ```
 	ssh -A username@login1.jasmin.ac.uk  # -A: enables agent forwarding
@@ -48,7 +48,7 @@ To see that your keys were indeed forwarded, simply list the added keys on the l
 ```
 
 
-5) SSH into science server
+### 5) SSH into science server
 From the login server, we can SSH onwards to one of the Sci servers. Here, let's SSH to `sci1` for exapmle. The [Jasmin wiki](https://github.com/ai4er-cdt/resources/wiki/JASMIN/) has a list of all available sci servers and theis specifications. 
 
 The command to log in is
@@ -56,7 +56,7 @@ The command to log in is
 	ssh username@sci1.jasmin.ac.uk  # note: this needs to be called from the login server
 ```
 	
-6) Set up automatic config for SSH into sci server
+### 6) Set up automatic config for SSH into sci server
 We can avoid to do this two step process to log into Jasmin servers with the help of an SSH config.
 For dealing with the SSH more conveniently, let's generate an ssh config in `~/.ssh/config`
 
@@ -119,12 +119,12 @@ Host jasmin-sci8
  ForwardAgent yes
 ```
  
-6) Logging in via our new fancy config
+### 7) Logging in via our new fancy config
 Now we can conveniently log into sci servers via 
 ```
 ssh jasmin-sci1
 ```
 
-7) SSH into via VSCode
+### 8) SSH into via VSCode
 If you use VSCode as an editor, you can download the [Remote SSH development](https://code.visualstudio.com/docs/remote/remote-overview) extension and simply open the VSCode on the remote machine for convenient development.
 VSCode even automatically forward the ports for you, so that you can even run jupyter notebooks on the remote and code in the familiar jupyter notebook environment on the browser of your local.
