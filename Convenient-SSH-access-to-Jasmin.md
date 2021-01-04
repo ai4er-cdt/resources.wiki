@@ -17,33 +17,35 @@ This [brief tutorial on the Cambridge VPN](https://github.com/ai4er-cdt/resource
 Next, you will need to set up SSH access to Jasmin. If you have already uploaded an SSH key to your Jasmin account, you can skip this step.
 
 To generate a new SSH key, use: 
-	```ssh-keygen -t rsa -b 2048 -C "crs_id@cam.ac.uk" -f ~/.ssh/id_rsa_jasmin```
+```shell
+ssh-keygen -t rsa -b 2048 -C "crs_id@cam.ac.uk" -f ~/.ssh/id_rsa_jasmin
+```
 	
 There's a private key (`id_rsa_jasmin`) and a public key (`id_rsa_jasmin.pub`) file. 
 Next, upload the content of the `id_rsa_jasmin.pub` file (PUBLIC KEY ONLY!) on your JASMIN profile [here](https://accounts.jasmin.ac.uk/account/login/?next=/account/profile/). You can simply paste it in the "SSH key" section.
 
 ### 3) Add ssh key to keychain
 Next, we need to add the ssh key to the key chain. This can be done with the commands
-```
-	eval $(ssh-agent -s)          # starts SSH agent
-	ssh-add ~/.ssh/id_rsa_jasmin  # adds the id_rsa_jasmin key. Rename to your key's name
+```shell
+eval $(ssh-agent -s)          # starts SSH agent
+ssh-add ~/.ssh/id_rsa_jasmin  # adds the id_rsa_jasmin key. Rename to your key's name
 	
-	# Check current keys
-	ssh-add -l                    # If successful you should see the name of your key after this command
+# Check current keys
+ssh-add -l                    # If successful you should see the name of your key after this command
 ```
 	
 ### 4) SSH into login server
 To log into jasmin, you can now simply use this command (`username` is your jasmin username)
-```
-	ssh -A username@login1.jasmin.ac.uk  # -A: enables agent forwarding
+```shell
+ssh -A username@login1.jasmin.ac.uk  # -A: enables agent forwarding
 ```
 
 The `-A` flag enables agent forwarding, which means that it essentially passes along your SSH keys to the current session on the Jasmin login server when logging in. This is important, because we will need to SSH on from the login server to e.g. one of the Sci servers and for this we need the SSH key again. Agent forwarding also allows you to push and pull directly from GitHub without needing to add yet another SSH key to your GitHub account.
 
 To see that your keys were indeed forwarded, simply list the added keys on the login server via
-```
+```shell
 # Demonstrate key forwarding via
-	ssh-add -l
+ssh-add -l
 # You should see your id_rsa_jasmin key (or equivalent)
 ```
 
@@ -52,8 +54,8 @@ To see that your keys were indeed forwarded, simply list the added keys on the l
 From the login server, we can SSH onwards to one of the Sci servers. Here, let's SSH to `sci1` for exapmle. The [Jasmin wiki](https://github.com/ai4er-cdt/resources/wiki/JASMIN/) has a list of all available sci servers and theis specifications. 
 
 The command to log in is
-```
-	ssh username@sci1.jasmin.ac.uk  # note: this needs to be called from the login server
+```shell
+ssh username@sci1.jasmin.ac.uk  # note: this needs to be called from the login server
 ```
 	
 ### 6) Set up automatic config for SSH into sci server
@@ -62,7 +64,7 @@ For dealing with the SSH more conveniently, let's generate an ssh config in `~/.
 
 Open (create if it doesn't exist yet) the file `~/.ssh/config` in your favourite editor. Then copy paste the following snippet and 
 substitute `PATH-TO-SSH-KEY` by the path to your `id_rsa_jasmin` key and `YOUR_JASMIN_USERNAME` by your Jasmin username:
-```
+```ssh-config
 Host jasmin-login
  HostName login1.jasmin.ac.uk
  IdentityFile PATH-TO-SSH-KEY
@@ -121,7 +123,7 @@ Host jasmin-sci8
  
 ### 7) Logging in via our new fancy config
 Now we can conveniently log into sci servers via 
-```
+```shell
 ssh jasmin-sci1
 ```
 
