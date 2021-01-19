@@ -60,6 +60,8 @@ A list of data transfer help pages is here: https://help.jasmin.ac.uk/category/2
 
 This page provides details of the software environments on JASMIN: https://help.jasmin.ac.uk/article/4729-jaspy-envs. Since Python is open source, there are subtle dependencies between package versions. We strongly recommend that you are aware of versions and use `module load jaspy/<python_version>/<release>` for consistency and continuity. If you need a new package, or an updated version, to the `jaspy` environments on JASMIN, please follow the procedure as described on the page. You can load different environments and run your code there to check dependencies on versions.
 
+If you need to install requirements for a specific project to work on the sci servers or a group workspace, make sure to use virtual environments after activating a jaspy module, as detailed [here](https://help.jasmin.ac.uk/article/4489-python-virtual-environments).
+
 If you are using Matplotlib to visualise data, there is some advice here: https://help.jasmin.ac.uk/article/4733-matplotlib. Especially on the batch server LOTUS, you need to set the rendering backend `matplotlib.use('agg')` before importing `matplotlib.pyplot` (https://matplotlib.org/faq/usage_faq.html#what-is-a-backend). 
 
 ## 6. Jupyter Notebook Service
