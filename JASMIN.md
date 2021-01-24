@@ -159,5 +159,8 @@ For more info on the specification of the scientific analysis servers, see the f
  </tbody> 
 </table>
 
-# 8. Convenient SSH access:
+## 8. Convenient SSH access:
 This [quick guide explains how to set up a convenient SSH access to Jasmin](https://github.com/ai4er-cdt/resources/wiki/Convenient-SSH-access-to-Jasmin) (via the SSH config file and proxy jumps) that makes developing on Jasmin feel like you're developing on your local machine.
+
+## 9. JASMIN GPU Tutorial
+This [guide explains how to use the JASMIN GPU nodes](https://github.com/ai4er-cdt/resources/wiki/JASMIN-GPU-Guide). Note that you first need to request access to the GPU cluster from JASMIN support.
