@@ -20,6 +20,8 @@
 
 # [Data](https://github.com/ai4er-cdt/Environmental_Intelligence)
 
+# [Earth Observsations](https://github.com/ai4er-cdt/resources/wiki/EO-Earth-Observations)
+
 # [Resources](https://github.com/ai4er-cdt/resources/wiki/Resources)
 
 # [EVT](https://github.com/ai4er-cdt/resources/wiki/EVT)
