@@ -40,7 +40,7 @@ Replace `docker://` with `shub://` to pull from the Singularity container hub.
 
 #### 3. Running Singularity containers
 
-There are then two important Singularity commands: `shell` and `run`. Both commands have two important flags: `--nv` and `-B`. The first enables NVIDIA GPU support inside the container - this is VERY IMPORTANT so you should always use it. The second allows you to mount a directory to the container.
+There are then two important Singularity commands: `shell` and `run`. Both these commands have two important flags: `--nv` and `-B`. The first enables NVIDIA GPU support inside the container - this is VERY IMPORTANT so you should always use it. The second allows you to mount a directory to the container.
 
 `shell` will run your container and go to an interactive shell inside it. For example:
 
@@ -52,7 +52,7 @@ The above command will open a shell inside the `pytorch-latest` container which 
 
 `singularity run --nv pytorch-latest.sif python main.py --mode=train --learning_rate=1e-3 --batch_size=256 --data_dir=/data/imagenet`
 
-The above command will run the container with GPU supprot and execute the python command inside the container with the specified arguments. You may need to install dependencies which are not in your container image, of course - this can be done by making a bash script which installs dependencies then runs the program, and calling *the bash script* at the end of `singularity run`.
+The above command will run the container with GPU support and execute the python command inside the container with the specified arguments. You may need to install dependencies which are not in your container image, of course - this can be done by making a bash script which installs dependencies then runs the program, and calling *the bash script* at the end of `singularity run`.
 
 ## Batch mode guide
 
