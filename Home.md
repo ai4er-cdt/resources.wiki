@@ -11,7 +11,7 @@ If you would like to contribute to the Wiki, please [start here](TODO).
 
 ## Weekly meetings
 
-These could be dates and times for weekly meetups, Zoom details shared in Slack https://ai4er.slack.com
+These could be dates and times for weekly meetups, Zoom details shared in [Slack](https://ai4er.slack.com)
 
 Virtual office space: [Gather Town](https://gather.town/app/iG3Tkhs6dOT63Fnf/basailab)
 
@@ -20,7 +20,7 @@ Virtual office space: [Gather Town](https://gather.town/app/iG3Tkhs6dOT63Fnf/bas
 * Lunch: TBD
 
 ## Talks
-Our weekly meeting is run by the Cambridge Environmental Data Science Group (CEDSG): http://talks.cam.ac.uk/show/index/95728
+Our weekly meeting is run by the [Cambridge Environmental Data Science Group (CEDSG)](http://talks.cam.ac.uk/show/index/95728)
 
 In addition you can attend these which might be of interest:
 * Climate Seminars within Cambridge: http://talks.cam.ac.uk/show/index/39636
