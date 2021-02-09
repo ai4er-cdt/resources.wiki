@@ -70,7 +70,7 @@ Advanced:
 - [Archive Sanity](http://www.arxiv-sanity.com/)
 - [Papers with Code](https://paperswithcode.com/)
 - [Machinelearning on Reddit](https://www.reddit.com/r/MachineLearning/)
-- [Weights and biases hyperparameter search](https://www.wandb.com/)
+- [Weights and Biases experiment logging](https://www.wandb.com/) - [Docs](https://docs.wandb.ai/quickstart)
 - [Kaggle](https://www.kaggle.com)
 - [The A-Z of AI and Machine Learning: Comprehensive Glossary](https://towardsdatascience.com/the-a-z-of-ai-and-machine-learning-comprehensive-glossary-fb6f0dd8230)
 - [Machine Learning Map](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
