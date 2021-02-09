@@ -24,6 +24,6 @@ This page summarizes a variety of useful python packages with a link to the pack
 5. [ipyleaflet](https://ipyleaflet.readthedocs.io/en/latest/) for interactive maps in Jupyter notebooks
 6. [geemap](https://github.com/giswqs/geemap) for interactive plotting based on ipyleaflet and Google Earth Engine
 7. [voila](https://voila.readthedocs.io/en/stable/using.html) turns Jupyter notebooks into standalone web applications
-
+8. [tqdm](https://pypi.org/project/tqdm/) endlessly customisable progress bars for loops that may be faster than print statements
 ### 5. Debugging
 1. [Interactive Python Debugger](https://docs.python.org/3/library/pdb.html): Allows you to walk through your code interactively instead of having to "print-debug". Also works nicely in notebooks. For additional syntax highlighting look at [ipdb](https://pypi.org/project/ipdb/).
