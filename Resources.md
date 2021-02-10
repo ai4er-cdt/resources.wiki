@@ -2,6 +2,7 @@ Welcome to the resources wiki!
 
 ## Python
 - [Basic Introduction Tutorial](https://pythonbasics.org/)
+- [Turing Institute Research Software Engineering Course](https://alan-turing-institute.github.io/rsd-engineeringcourse/)
 - [Code Style Guide: PEP8](https://www.python.org/dev/peps/pep-0008/)
 - [Guide to Environments and Conda](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)
 - [Jupyter Notebooks Guide](https://www.dataquest.io/blog/jupyter-notebook-tutorial/)
