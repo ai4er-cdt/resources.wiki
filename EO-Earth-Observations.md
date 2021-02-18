@@ -12,7 +12,7 @@ https://eo-college.org/resource/classification/
 
 ## Tools and platforms
 
-JASMIN - available sentinel 1,2 and 3 and Landsat 5,7 and 8 can be searched at https://geo-search.ceda.ac.uk/
+JASMIN - available Sentinel 1,2 and 3 and Landsat 5, 7 and 8 can be searched at https://geo-search.ceda.ac.uk/
 
 SNAP toolbox - https://step.esa.int/main/toolboxes/snap/ 
 
