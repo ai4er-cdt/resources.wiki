@@ -17,6 +17,7 @@
 # [JASMIN](https://github.com/ai4er-cdt/resources/wiki/JASMIN)
 - [Getting started with Jasmin](https://github.com/ai4er-cdt/resources/wiki/JASMIN)
 - [SSH Tutorial](https://github.com/ai4er-cdt/resources/wiki/Convenient-SSH-access-to-Jasmin)
+- [Conda configuration](https://github.com/ai4er-cdt/resources/wiki/Conda-configuration-on-JASMIN)
 - [GPU Tutorial](https://github.com/ai4er-cdt/resources/wiki/JASMIN-GPU-Guide)
 
 # [Descartes Labs](https://github.com/ai4er-cdt/resources/wiki/Descartes-Labs)
