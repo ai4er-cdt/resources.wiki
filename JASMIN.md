@@ -58,17 +58,17 @@ A list of data transfer help pages is here: https://help.jasmin.ac.uk/category/2
 
 ## 5. Python 3
 
-This page provides details of the software environments on JASMIN: https://help.jasmin.ac.uk/article/4729-jaspy-envs. Since Python is open source, there are subtle dependencies between package versions. We strongly recommend that you are aware of versions and use `module load jaspy/<python_version>/<release>` for consistency and continuity. If you need a new package, or an updated version, to the `jaspy` environments on JASMIN, please follow the procedure as described on the page. You can load different environments and run your code there to check dependencies on versions.
+JASMIN has some built in virtual environments under `module load jaspy`: https://help.jasmin.ac.uk/article/4729-jaspy-envs.
 
-If you need to install requirements for a specific project to work on the sci servers or a group workspace, make sure to use virtual environments after activating a jaspy module, as detailed [here](https://help.jasmin.ac.uk/article/4489-python-virtual-environments).
+If you want, you can use venv to install your packages on top of this as detailed [here](https://help.jasmin.ac.uk/article/4489-python-virtual-environments). However, many things are simplified, particularly using the batch computing cluster, if you simply install packages to your home directory. You can install [conda](https://docs.conda.io/en/latest/miniconda.html) there and setup conda so that it automatically activates when you SSH in, or when you run a job on the LOTUS cluster. Instructions to do this are here:
 
 If you are using Matplotlib to visualise data, there is some advice here: https://help.jasmin.ac.uk/article/4733-matplotlib. Especially on the batch server LOTUS, you need to set the rendering backend `matplotlib.use('agg')` before importing `matplotlib.pyplot` (https://matplotlib.org/faq/usage_faq.html#what-is-a-backend). 
 
 ## 6. Jupyter Notebook Service
 
-Instructions are here https://help.jasmin.ac.uk/article/4851-jasmin-notebook-service. An introduction is here https://github.com/cedadev/ceda-notebooks/blob/master/notebooks/intro/notebook-tour.ipynb. 
+JASMIN has a special Jupyter notebook service, as detailed here: https://help.jasmin.ac.uk/article/4851-jasmin-notebook-service. However, it is often easier to just install Jupyter in a virtual environment in your home directory, and run it from there. You can then use port forwarding to access the notebook from your computer, or use VS Code to develop on the JASMIN Sci servers with its built-in notebook editor.
 
-Once you have the JupyterLab interface, the left hand panel will show your home directory. For security reasons, it is not possible for a user to open a notebook from outside of their home directory. Notebooks can access files from the CEDA Archive, and also have read-only access to group workspaces. Launch a new notebook and write the code
+If you wish to use JASMIN's notebook service, an introduction is here https://github.com/cedadev/ceda-notebooks/blob/master/notebooks/intro/notebook-tour.ipynb. Once you have the JupyterLab interface, the left hand panel will show your home directory. For security reasons, it is not possible for a user to open a notebook from outside of their home directory. Notebooks can access files from the CEDA Archive, and also have read-only access to group workspaces. Launch a new notebook and write the code
 ```python
 with open('/gws/nopw/j04/ai4er/wiki_link.txt') as file: # file closed after with block
     print(file.read())
