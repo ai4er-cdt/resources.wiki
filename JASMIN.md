@@ -60,7 +60,7 @@ A list of data transfer help pages is here: https://help.jasmin.ac.uk/category/2
 
 JASMIN has some built in virtual environments under `module load jaspy`: https://help.jasmin.ac.uk/article/4729-jaspy-envs.
 
-If you want, you can use venv to install your packages on top of this as detailed [here](https://help.jasmin.ac.uk/article/4489-python-virtual-environments). However, many things are simplified, particularly using the batch computing cluster, if you simply install packages to your home directory. You can install [conda](https://docs.conda.io/en/latest/miniconda.html) there and setup conda so that it automatically activates when you SSH in, or when you run a job on the LOTUS cluster. Instructions to do this are here:
+If you want, you can use venv to install your packages on top of this as detailed [here](https://help.jasmin.ac.uk/article/4489-python-virtual-environments). However, many things are simplified, particularly using the batch computing cluster, if you simply install packages to your home directory. You can install [conda](https://docs.conda.io/en/latest/miniconda.html) there and setup conda so that it automatically activates when you SSH in, or when you run a job on the LOTUS cluster. Instructions to do this [are in the Conda configuration tutorial in the sidebar](https://github.com/ai4er-cdt/resources/wiki/Conda-configuration-on-JASMIN).
 
 If you are using Matplotlib to visualise data, there is some advice here: https://help.jasmin.ac.uk/article/4733-matplotlib. Especially on the batch server LOTUS, you need to set the rendering backend `matplotlib.use('agg')` before importing `matplotlib.pyplot` (https://matplotlib.org/faq/usage_faq.html#what-is-a-backend). 
 
