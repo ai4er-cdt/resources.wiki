@@ -10,7 +10,9 @@ The most important software on the nodes is:
 
 - Singularity 3.4.1 - a container manager for clusters that supports GPU containers
 
-It is recommended that you use packages compatible with CUDA 10.1 (located in `/usr/bin/cuda-10.1/` in the GPU cluster's filesystem), since this seems to be the main driver installation. The simplest way of running programs on the GPU nodes is to first submit a job to the `lotus_gpu` queue, then within the job activate a `conda` environment installed in your home directory and run your program. Alternatively, you can open a Singularity container within the job with the dependencies you want and run your program, but this is more complex.
+It is recommended that you use packages compatible with CUDA 10.1 (located in `/usr/bin/cuda-10.1/` in the GPU cluster's filesystem), since this seems to be the main driver installation. For example, `conda install -c pytorch torchvision cudatoolkit=10.1 pytorch` will install Pytorch compatible with CUDA 10.1.
+
+The simplest way of running programs on the GPU nodes is to first submit a job to the `lotus_gpu` queue, then within the job activate a `conda` environment installed in your home directory and run your program. Alternatively, you can open a Singularity container within the job with the dependencies you want and run your program, but this is more complex.
 
 ## Interactive mode guide
 
