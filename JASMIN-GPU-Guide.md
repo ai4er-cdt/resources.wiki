@@ -24,17 +24,31 @@ You are now in a GPU node (use `nvidia-smi` to see the specs and ignore the "CUD
 
 ## Batch mode guide
 
-TODO
+You can submit job scripts via the command line, simply by prepending a command to run your program with `sbatch` followed by some flags to customise the job options. However, the preferred way is to submit a script with the SLURM options followed by a sequence of commands to run your program. An example script is shown below:
+```bash
+#!/bin/bash
+#SBATCH --partition=lotus_gpu
+#SBATCH --account=lotus_gpu
+#SBATCH --gres=gpu:1 # Request a number of GPUs
+#SBATCH --time=12:00:00 # Set a runtime for the job in HH:MM:SS
+#SBATCH --mem=32000 # Set the amount of memory for the job in MB.
+
+conda activate myenv
+python src/main.py
+```
+A detailed list of options can be found [here](https://help.jasmin.ac.uk/article/4891-lsf-to-slurm-quick-reference), and contains options for specifying the job name, output file, etc. IMPORTANT: note that the GPU queue currently has a maximum runtime of 168 hours.
 
 ## Libraries that integrate with SLURM
 
+This is a non-exhaustive list of Python libraries designed for GPU work which have SLURM integrations.
+
 ### Submitit
 
-### Weights and Biases
-
-### Hydra
+[Submitit](https://github.com/facebookincubator/submitit) is a Python library by Facebook AI Research that allows you to submit SLURM jobs from code, and therefore submit multiple jobs programmatically. This may be useful for submitting multiple jobs, checkpointing jobs just before they are timed out and automatically re-queuing, etc. The [Hydra library](https://hydra.cc/), which is an `argparse` replacement for Python, has integration with Submitit allowing for easy access to all the SLURM parameters as Python arguments.
 
 ### Pytorch Lightning
+
+[Pytorch Lightning](https://www.pytorchlightning.ai/) is a wrapper library around Pytorch which greatly reduces the boilerplate for many common tasks, such as parallelising code over multiple GPUs. As described [here](https://pytorch-lightning.readthedocs.io/en/stable/clouds/slurm.html), Lightning can automatically distribute your program across multiple nodes in a GPU cluster. It can also automatically checkpoint just before your job time is about to expire, requeue the job, and resume from the checkpoint. Lightning also has a Python interface to SLURM somewhat like Submitit, so this is another way to queue multiple jobs from within Python.
 
 ## Singularity
 
