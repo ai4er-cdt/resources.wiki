@@ -20,7 +20,7 @@ Once you have access to the `lotus_gpu` queue, you can launch an interactive ter
 
 `srun --gres=gpu:1 --partition=lotus_gpu --account=lotus_gpu --pty /bin/bash`
 
-You are now in a GPU node (use `nvidia-smi` to see the specs and ignore the "CUDA Version 11.0" label there, you are by default using CUDA 10.1). The full JASMIN filesystem is available from here (home dir, group workspaces, CEDA archive, etc). If you followed the instructions in the [Conda configuration tutorial](https://github.com/ai4er-cdt/resources/wiki/Conda-configuration-on-JASMIN), then `conda` should automatically activate, and you can run your programs from here on the GPU as you would expect. Remember you can use `nvidia-smi` to inspect the state of your GPU.
+You are now in a GPU node (use `nvidia-smi` to see the specs and ignore the "CUDA Version 11.0" label there, you are by default using CUDA 10.1). The full JASMIN filesystem is available from here (home dir, group workspaces, CEDA archive, etc). If you followed the instructions in the [Conda configuration tutorial](https://github.com/ai4er-cdt/resources/wiki/Conda-configuration-on-JASMIN), then `conda` should automatically activate, and you can run your programs from here on the GPU as you would expect.
 
 ## Batch mode guide
 
