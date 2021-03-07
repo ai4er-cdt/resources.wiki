@@ -1,4 +1,4 @@
-The [JASMIN GPU cluster](https://help.jasmin.ac.uk/article/4951-gpu-testing) consists of 3 GPU nodes - two nodes with 2 Nvidia V100 GPUs each (V100s have 32GB VRAM), and one node with 4 V100s. Jobs are submitted through SLURM and the GPUs can be used in both interactive (a terminal with access to the GPU) and batch mode (submit a predefined script to the GPU). Currently, you are required to contact JASMIN support in order to use the GPUs.
+The [JASMIN GPU cluster](https://help.jasmin.ac.uk/article/4951-gpu-testing) consists of 3 GPU nodes - two nodes with 2 Nvidia V100 GPUs each (V100s have 32GB VRAM), and one node with 4 V100s. Jobs are submitted through the SLURM queue manager and the GPUs can be used in both interactive (a terminal with access to the GPU) and batch mode (submit a predefined script to the GPU). Currently, you are required to contact JASMIN support in order to use the GPUs.
 
 The most important software on the nodes is:
 
