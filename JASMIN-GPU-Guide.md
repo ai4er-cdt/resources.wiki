@@ -40,7 +40,7 @@ TODO
 
 ## Singularity
 
-Singularity has some nice features to be aware of:
+Singularity is a way of running your programs inside containers on a compute cluster. It has some nice features to be aware of:
 
 - The home directory is automatically mounted, so unlike Docker you aren't working in the isolated container's filesystem by default. Other directories like the AI4ER group workspace can be mounted manually.
 - Singularity has its own container library, but most importantly it can pull containers from Dockerhub and use them as Singularity containers. This means you will usually want to use standard Docker containers with a Python installation, like the Anaconda/Pytorch/Tensorflow latest.
