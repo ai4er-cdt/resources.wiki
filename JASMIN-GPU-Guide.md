@@ -34,7 +34,7 @@ You can submit job scripts via the command line, simply by prepending a command 
 #SBATCH --mem=32000 # Set the amount of memory for the job in MB.
 
 conda activate myenv
-python src/main.py
+srun python src/main.py
 ```
 A detailed list of options can be found [here](https://help.jasmin.ac.uk/article/4891-lsf-to-slurm-quick-reference), and contains options for specifying the job name, output file, etc. IMPORTANT: note that the GPU queue currently has a maximum runtime of 168 hours.
 
