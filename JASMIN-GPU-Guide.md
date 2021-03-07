@@ -42,7 +42,7 @@ A detailed list of options can be found [here](https://help.jasmin.ac.uk/article
 
 This is a non-exhaustive list of Python libraries designed for GPU work which have SLURM integrations.
 
-### Submitit
+### Submitit and Hydra
 
 [Submitit](https://github.com/facebookincubator/submitit) is a Python library by Facebook AI Research that allows you to submit SLURM jobs from code, and therefore submit multiple jobs programmatically. This may be useful for submitting multiple jobs, checkpointing jobs just before they are timed out and automatically re-queuing, etc. The [Hydra library](https://hydra.cc/), which is an `argparse` replacement for Python, has integration with Submitit allowing for easy access to all the SLURM parameters as Python arguments.
 
