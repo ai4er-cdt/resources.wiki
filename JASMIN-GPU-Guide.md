@@ -28,6 +28,16 @@ You are now in a GPU node (use `nvidia-smi` to see the specs and ignore the "CUD
 
 TODO
 
+## Libraries that integrate with SLURM
+
+### Submitit
+
+### Weights and Biases
+
+### Hydra
+
+### Pytorch Lightning
+
 ## Singularity
 
 Singularity has some nice features to be aware of:
