@@ -82,6 +82,6 @@ The above command will open a shell inside the `pytorch-latest` container which 
 
 `singularity exec --nv pytorch-latest.sif python main.py --mode=train --learning_rate=1e-3 --batch_size=256 --data_dir=/data/imagenet`
 
-The above command will run the container with GPU support and execute the python command inside the container with the specified arguments. You may need to install dependencies which are not in your container image, of course - this can be done by making a bash script which installs dependencies then runs the program, and calling the bash script at the end of `singularity exec`.
+The above command will run the container with GPU support and execute the python command inside the container with the specified arguments. You may need to install dependencies which are not in your container image, of course - this can be done by making a bash script which installs dependencies then runs the program, and calling the bash script at the end of `singularity exec`. This `singularity exec` command is what you would use at the end of your SLURM submission script to run your program.
 
 The above commands can be used in interactive mode and in batch mode (inside a script).
