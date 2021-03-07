@@ -24,7 +24,7 @@ In the 'What will you be using JASMIN for' box, put something along the lines of
 
 Once you've confirmed your email address, you'll be asked for some account details, including an SSH Public Key. If you do not yet have an SSH Public key [follow this guide to set up an SSH key pair](https://help.jasmin.ac.uk/article/185-generate-ssh-key-pair). If using [MobaXterm](https://mobaxterm.mobatek.net/documentation.html) on Windows, first choose a persistent home directory in _Settings/ Configuration / General_ for MobaXterm as explained [here]((https://help.jasmin.ac.uk/article/4832-mobaxterm, ).
 
-Your account so far is just a profile on the accounts portal but has no privileges. If you intend to use JASMIN computing resources you need to apply for the `jasmin-login` service, which will allow you to connect to JASMIN machines using [ssh](https://help.jasmin.ac.uk/article/161-get-login-account). When asked for supporting information provide the same information as when applying for the account. This service allocates you a home area of 100GB, and you can access the login servers using SSH. You can submit jobs to LOTUS using the batch scheduler SLURM. To submit python scripts, this [example of submitting a script](http://gws-access.jasmin.ac.uk/public/bas_climate/files/scott/pybsub.py) might be useful.
+Your account so far is just a profile on the accounts portal but has no privileges. If you intend to use JASMIN computing resources you need to apply for the `jasmin-login` service, which will allow you to connect to JASMIN machines using [ssh](https://help.jasmin.ac.uk/article/161-get-login-account). When asked for supporting information provide the same information as when applying for the account. This service allocates you a home area of 100GB, and you can access the login servers using SSH. You can submit jobs to LOTUS using the batch scheduler SLURM. To submit python scripts, this [example of submitting a script](http://gws-access.jasmin.ac.uk/public/bas_climate/files/scott/pybsub.py) might be useful, and the JASMIN documentation provides a [beginner example](https://help.jasmin.ac.uk/article/4890-how-to-submit-a-job-to-slurm)
 
 You can apply to access our 10TB Group Work Space (GWS) following [these instructions](https://help.jasmin.ac.uk/article/3801-apply-for-access-to-a-gws). The [ai4er group work space](https://accounts.jasmin.ac.uk/account/login/?next=/services/group_workspaces/ai4er/) can be found by searching for ai4er or following [this link](https://accounts.jasmin.ac.uk/services/group_workspaces/ai4er/). For supporting information provide the same information as when applying for the account.
 
@@ -153,7 +153,7 @@ For more info on the specification of the scientific analysis servers, see the f
    <td style="text-align: right;"> P (CentOS7) </td> 
    <td style="text-align: right;"> Intel(R) Xeon(R) Gold 5118 CPU @ 2.30GHz<br> </td> 
    <td style="text-align: right;"> 24 </td> 
-   <td style="text-align: right;"> 383. </td> 
+   <td style="text-align: right;"> 383 </td> 
    <td style="text-align: right;"> - </td> 
   </tr>  
  </tbody> 
