@@ -17,4 +17,4 @@ if [[ $- == *i* && -f ~/.bashrc ]]; then
     . ~/.bashrc
 fi
 ```
-Then press Ctrl+O, Enter, Ctrl+X to save and exit the file. Now type `logout` to exit JASMIN, and immediately SSH back into JASMIN. You should see `(miniconda3)` prefixed to your prompt, and this should work on any of the sci servers - conda now has a stable installation that you can do whatever you like with.
+Then press Ctrl+O, Enter, Ctrl+X to save and exit the file. Now type `logout` to exit JASMIN, and immediately SSH back into JASMIN. You can type `conda` to see if it worked, and you should see `(miniconda3)` prefixed to your prompt (on some terminals this doesn't happen). This should work on any of the sci servers - conda now has a stable installation that you can do whatever you like with.
