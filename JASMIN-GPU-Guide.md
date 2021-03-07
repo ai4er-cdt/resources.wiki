@@ -16,8 +16,6 @@ The simplest way of running programs on the GPU nodes is to first submit a job t
 
 ## Interactive mode guide
 
-#### 1. Accessing a GPU node
-
 Once you have access to the `lotus_gpu` queue, you can launch an interactive terminal on a GPU node with the command
 
 `srun --gres=gpu:1 --partition=lotus_gpu --account=lotus_gpu --pty /bin/bash`
