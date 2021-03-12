@@ -2,6 +2,8 @@ The JASMIN platform is the Natural Environment Research Council (NERC)'s compute
 
 The start of [JASMIN's documentation](https://help.jasmin.ac.uk/category/158-getting-started) is here. There are [video instructions](https://www.youtube.com/playlist?list=PLhF74YhqhjqlRhR2ACSC32eJ4FHzAstoz).
 
+There are a set of [exercises for getting started](https://github.com/cedadev/jasmin-workshop) from a workshop.
+
 **Note: in the process of being updated:** This [GitHub](https://github.com/cedadev/jasmin-workshop) has recordings for various workshops with accompanying exercises, in particular:
 * Accessing and using the JASMIN “scientific analyis” severs
 * Copy data to JASMIN to share with collaborators
