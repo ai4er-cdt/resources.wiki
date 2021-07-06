@@ -30,7 +30,7 @@ Your account so far is just a profile on the accounts portal but has no privileg
 
 You can apply to access our 10TB Group Work Space (GWS) following [these instructions](https://help.jasmin.ac.uk/article/3801-apply-for-access-to-a-gws). The [ai4er group work space](https://accounts.jasmin.ac.uk/account/login/?next=/services/group_workspaces/ai4er/) can be found by searching for ai4er or following [this link](https://accounts.jasmin.ac.uk/services/group_workspaces/ai4er/). For supporting information provide the same information as when applying for the account.
 
-Another service to apply for is the Jupyter Notebook service. Follow [instructions here](https://help.jasmin.ac.uk/article/4851-jasmin-notebook-service).
+It is no longer necessary to apply for the Jupyter Notebook service. It is available to all users holding the jasmin-login user role. Follow [instructions here](https://help.jasmin.ac.uk/article/4851-jasmin-notebook-service).
 
 The approval process can take a couple of days.
 
