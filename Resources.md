@@ -115,10 +115,11 @@ These resources are ordered by usefulness within each subsection.
 - [Part 2 of the Deep Learning textbook](http://www.deeplearningbook.org/) - even more detailed version of the above
 - [CS231n (Stanford)](https://cs231n.github.io/convolutional-networks/) - one of the best explanations of neural networks specialised for images
 - [Introduction to LSTMs by Chris Olah](https://colah.github.io/posts/2015-08-Understanding-LSTMs/) - very good explanation with intuition.
+- - [A Survey of Uncertainty in Deep Neural Networks](https://arxiv.org/abs/2107.03342)
 
 #### Code
 - [PyTorch basic tutorial](https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html) - PyTorch is a Python library for neural networks that is the most popular among researchers (due to the clunkiness of Tensorflow, the other popular library)
 - [JAX library](https://github.com/google/jax) and [tutorial](https://jax.readthedocs.io/en/latest/notebooks/quickstart.html) - JAX is a relatively new neural network library which is basically Numpy + AutoDiff + GPU support. It's a much more bare bones framework compared to PyTorch but can be useful to see exactly what is going on.
 
-#### Academic Writing
+## Academic Writing
 [Podcast with Karen Ottewell](https://www.dorisandbertie.com/goodcopybadcopy/dr-karen-ottewell), who is Director of Academic Development and Training for International Students. Academic writing and argumentation is in itself a different form of English also for first language speakers. Especially interesting is the difference between writer responsibility and reader responsibility.  Writer responsibility means that the writer has to guide and to make the effort for the reader to understand. Reader responsibility means that the reader has to make the effort. Writer responsibility is not just about clarity, but also structure. You might find more resources suitable for yourself here https://www.langcen.cam.ac.uk/adtis/adtis-index.html
