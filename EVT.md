@@ -25,8 +25,3 @@ Coronavirus:
 - Nice paper on Pandemics from an EVT perspective, which claims the dubious honour of being so good that they managed to get wikipedia into their references in Nature Physics: <https://www-nature-com.ezp.lib.cam.ac.uk/articles/s41567-020-0921-x>
 - <https://arxiv.org/abs/2007.16096>
 - <https://www.endcoronavirus.org/>
-
-Experts on Twitter *These people got the pandemic right back in January, and deserve infinitely more respect than the WHO*:
- - Nassim Nicholas Taleb @nntaleb
- - Yaneer Bar-Yam @yaneerbaryam
- - Joe Norman @normonics
