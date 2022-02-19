@@ -2,7 +2,7 @@ The [JASMIN GPU cluster](https://help.jasmin.ac.uk/article/4951-gpu-testing) con
 
 The most important software on the nodes is:
 
-- CUDA drivers 10.1, and CUDA libraries 10.0 and 10.1
+- CUDA support, including relatively up to date GPU drivers
 
 - cuDNN (Deep Neural Network Library)
 
@@ -10,9 +10,15 @@ The most important software on the nodes is:
 
 - Singularity 3.4.1 - a container manager for clusters that supports GPU containers
 
-It is recommended that you use packages compatible with CUDA 10.1 (located in `/usr/bin/cuda-10.1/` in the GPU cluster's filesystem), since this seems to be the main driver installation. For example, `conda install -c pytorch torchvision cudatoolkit=10.1 pytorch` will install the latest Pytorch compatible with CUDA 10.1.
-
 The simplest way of running programs on the GPU nodes is to first submit a job to the `lotus_gpu` queue, then within the job activate a `conda` environment installed in your home directory and run your program. Alternatively, you can open a Singularity container within the job with the dependencies you want and run your program, but this is more complex.
+
+## CUDA Compatibility and Machine Learning Libraries
+
+As of the time of writing, `ls -l /usr/local | grep cuda` from a GPU node shows the list of CUDA versions installed, and that `cuda` maps to version 10.1. However, this is misleading, since you can use more recent versions via installing packages that come packaged with CUDA, such as PyTorch. `nvidia-smi` will show in the top right corner *the latest version of CUDA compatible with the GPU drivers on the cluster*. This means that for installing Pytorch, you want to install the latest version with `cudatoolkit` version less than the CUDA version in `nvidia-smi`.
+
+At the time of writing, `nvidia-smi` shows CUDA 11.5 in the top right (because this is the version supported by the GPU drivers on the cluster), and so to install the latest PyTorch you would use `conda install pytorch torchvision torchaudio cudatoolkit=11.3 -c pytorch`, since 11.3 is the latest CUDA supported by PyTorch. To verify this, run `python -c "import torch;print(torch.version.cuda)"` once installed and this should print the version of CUDA that PyTorch is using ("11.3" in this example).
+
+Note that the JAX machine learning framework does *not* come bundled with CUDA so you may need to install the version of Jax compatible with the default JASMIN GPU node CUDA (10.1 as of the time of writing, as described above).
 
 ## Interactive mode guide
 
@@ -20,7 +26,7 @@ Once you have access to the `lotus_gpu` queue, you can launch an interactive ter
 
 `srun --gres=gpu:1 --partition=lotus_gpu --account=lotus_gpu --pty /bin/bash`
 
-You are now in a GPU node (use `nvidia-smi` to see the specs and ignore the "CUDA Version 11.0" label there, you are by default using CUDA 10.1). The full JASMIN filesystem is available from here (home dir, group workspaces, CEDA archive, etc). If you followed the instructions in the [Conda configuration tutorial](https://github.com/ai4er-cdt/resources/wiki/Conda-configuration-on-JASMIN), then `conda` should automatically activate, and you can run your programs from here on the GPU as you would expect.
+You are now in a GPU node (use `nvidia-smi` to see the GPU available). The full JASMIN filesystem is available from here (home dir, group workspaces, CEDA archive, etc). If you followed the instructions in the [Conda configuration tutorial](https://github.com/ai4er-cdt/resources/wiki/Conda-configuration-on-JASMIN), then `conda` should automatically activate, and you can run your programs from here on the GPU as you would expect.
 
 ## Batch mode guide
 
