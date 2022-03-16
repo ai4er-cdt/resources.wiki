@@ -42,6 +42,8 @@ You can submit job scripts via the command line, simply by prepending a command 
 conda activate myenv
 srun python src/main.py
 ```
+Note that wrapping your python script in `srun` within the batch script ensures that the parallel environment is properly setup.
+
 A detailed list of options can be found [here](https://help.jasmin.ac.uk/article/4891-lsf-to-slurm-quick-reference), and contains options for specifying the job name, output file, etc. IMPORTANT: note that the GPU queue currently has a maximum runtime of 168 hours. Note that the default memory allocation is 8192MB, so your program will be killed in either interactive or batch mode if it uses more than this. Setting `--mem=32000` is a good start.
 
 ## Libraries that integrate with SLURM
