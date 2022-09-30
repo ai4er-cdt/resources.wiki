@@ -1,4 +1,4 @@
-The [JASMIN GPU cluster](https://help.jasmin.ac.uk/article/4951-gpu-testing) consists of 3 GPU nodes - two nodes with 2 Nvidia V100 GPUs each (V100s have 32GB VRAM), and one node with 4 V100s. Jobs are submitted through the SLURM queue manager and the GPUs can be used in both interactive (a terminal with access to the GPU) and batch mode (submit a predefined script to the GPU). Currently, you are required to contact JASMIN support in order to use the GPUs.
+JASMIN contains two GPU partitions, a [testing partition](https://help.jasmin.ac.uk/article/4951-gpu-testing) consisting of 3 GPU nodes - two nodes with 2 Nvidia V100 GPUs each (V100s have 32GB VRAM), and one node with 4 V100s, and a larger partition which is still being opened up for general use. Jobs are submitted through the SLURM queue manager and the GPUs can be used in both interactive (a terminal with access to the GPU) and batch mode (submit a predefined script to the GPU). Currently, you are required to contact JASMIN support in order to use the GPUs.
 
 The most important software on the nodes is:
 
@@ -24,7 +24,11 @@ Note that the JAX machine learning framework does *not* come bundled with CUDA s
 
 Once you have access to the `lotus_gpu` queue, you can launch an interactive terminal on a GPU node with the command
 
-`srun --gres=gpu:1 --partition=lotus_gpu --account=lotus_gpu --pty /bin/bash`
+`salloc --gres=gpu:1 --partition=lotus_gpu --account=lotus_gpu`
+
+and then run 
+
+`srun --pty /bin/bash`
 
 You are now in a GPU node (use `nvidia-smi` to see the GPU available). The full JASMIN filesystem is available from here (home dir, group workspaces, CEDA archive, etc). If you followed the instructions in the [Conda configuration tutorial](https://github.com/ai4er-cdt/resources/wiki/Conda-configuration-on-JASMIN), then `conda` should automatically activate, and you can run your programs from here on the GPU as you would expect.
 
